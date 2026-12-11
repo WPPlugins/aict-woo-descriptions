@@ -1,0 +1,374 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aict-woo-descriptions 2.0.1\n"
+"Language: de_DE\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "AI Central Tools"
+msgstr "AI Central Tools"
+
+msgid "Settings"
+msgstr "Einstellungen"
+
+msgid "That does not look like an AI Central Tools API key (it starts with aict_)."
+msgstr "Das sieht nicht nach einem API-Schlüssel von AI Central Tools aus (er beginnt mit aict_)."
+
+msgid "AI Central Tools – Product Descriptions"
+msgstr "AI Central Tools – Produktbeschreibungen"
+
+msgid "API key"
+msgstr "API-Schlüssel"
+
+msgid "Leave empty to keep the saved key. Enter - to remove it."
+msgstr "Leer lassen, um den gespeicherten Schlüssel zu behalten. - eingeben, um ihn zu entfernen."
+
+msgid "Language"
+msgstr "Sprache"
+
+msgid "Same as the site"
+msgstr "Wie die Website"
+
+msgid "Meta description"
+msgstr "Meta-Description"
+
+msgid "Add your API key in <a href=\"%s\">WooCommerce → AI Central Tools</a> first."
+msgstr "Fügen Sie zuerst Ihren API-Schlüssel unter <a href=\"%s\">WooCommerce → AI Central Tools</a> hinzu."
+
+msgid "A bulk draft for this product is waiting for review."
+msgstr "Für dieses Produkt wartet ein Entwurf aus der Massenerstellung auf Ihre Prüfung."
+
+msgid "Generate description (AI Central Tools)"
+msgstr "Beschreibung erzeugen (AI Central Tools)"
+
+msgid "Uses the product name, categories, attributes and short description. The result replaces the description in the editor; nothing is saved until you click Update."
+msgstr "Verwendet Produktname, Kategorien, Eigenschaften und Kurzbeschreibung. Das Ergebnis ersetzt die Beschreibung im Editor; gespeichert wird erst, wenn Sie auf Aktualisieren klicken."
+
+msgid "Writing… this takes 5–20 seconds."
+msgstr "Wird geschrieben … das dauert 5–20 Sekunden."
+
+msgid "Done. Check the text, then click Update to save."
+msgstr "Fertig. Prüfen Sie den Text und klicken Sie dann zum Speichern auf Aktualisieren."
+
+msgid "Credits left: %d"
+msgstr "Verbleibendes Guthaben: %d"
+
+msgid "Replace the current description?"
+msgstr "Die aktuelle Beschreibung ersetzen?"
+
+msgid "Could not generate the description."
+msgstr "Die Beschreibung konnte nicht erzeugt werden."
+
+msgid "The API key is missing, wrong or revoked. Check it in WooCommerce → AI Central Tools."
+msgstr "Der API-Schlüssel fehlt, ist falsch oder wurde widerrufen. Prüfen Sie ihn unter WooCommerce → AI Central Tools."
+
+msgid "The API needs a Pro plan or higher on aicentraltools.com."
+msgstr "Die API erfordert auf aicentraltools.com den Tarif Pro oder höher."
+
+msgid "Not enough credits in your AI Central Tools account. Buy a credit pack at aicentraltools.com/pricing/."
+msgstr "Nicht genug Guthaben in Ihrem Konto bei AI Central Tools. Ein Guthabenpaket erhalten Sie unter aicentraltools.com/pricing/."
+
+msgid "Too many requests. Wait a minute and try again."
+msgstr "Zu viele Anfragen. Warten Sie eine Minute und versuchen Sie es erneut."
+
+msgid "Could not reach aicentraltools.com. Try again."
+msgstr "aicentraltools.com ist nicht erreichbar. Versuchen Sie es erneut."
+
+msgid "The AI Central Tools API is not available right now."
+msgstr "Die API von AI Central Tools ist gerade nicht verfügbar."
+
+msgid "You cannot edit this product."
+msgstr "Sie dürfen dieses Produkt nicht bearbeiten."
+
+msgid "Give the product a name first."
+msgstr "Geben Sie dem Produkt zuerst einen Namen."
+
+msgid "Generate descriptions (AI Central Tools)"
+msgstr "Beschreibungen erzeugen (AI Central Tools)"
+
+msgid "Regenerate descriptions, also unchanged products (AI Central Tools)"
+msgstr "Beschreibungen neu erzeugen, auch für unveränderte Produkte (AI Central Tools)"
+
+msgid "AI description drafts"
+msgstr "KI-Beschreibungsentwürfe"
+
+msgid "Products queued for descriptions: %d. They are written in the background, a few at a time, and wait as drafts for your review."
+msgstr "Produkte in der Warteschlange: %d. Die Beschreibungen werden im Hintergrund nach und nach geschrieben und warten als Entwürfe auf Ihre Prüfung."
+
+msgid "Still in the queue: %d."
+msgstr "Noch in der Warteschlange: %d."
+
+msgid "Drafts ready for review: %d."
+msgstr "Entwürfe bereit zur Prüfung: %d."
+
+msgid "Drafts that need your check: %d."
+msgstr "Entwürfe, die Ihre Prüfung brauchen: %d."
+
+msgid "The queue stopped:"
+msgstr "Die Warteschlange wurde angehalten:"
+
+msgid "Review drafts"
+msgstr "Entwürfe prüfen"
+
+msgid "Applied: %1$d. Kept for your check: %2$d."
+msgstr "Übernommen: %1$d. Zur Prüfung zurückbehalten: %2$d."
+
+msgid "Each draft waits here until you apply it; the live product description does not change before that. Edit the text if needed. A draft with a [verify: …] mark cannot be applied until you confirm or remove the claim."
+msgstr "Jeder Entwurf wartet hier, bis Sie ihn übernehmen; bis dahin ändert sich die Produktbeschreibung im Shop nicht. Bearbeiten Sie den Text bei Bedarf. Ein Entwurf mit einer Markierung [prüfen: …] kann erst übernommen werden, wenn Sie die Angabe bestätigen oder entfernen."
+
+msgid "No drafts are waiting. Select products in Products and choose Generate descriptions (AI Central Tools) in Bulk actions."
+msgstr "Es warten keine Entwürfe. Wählen Sie unter Produkte die gewünschten Produkte aus und wählen Sie bei den Mehrfachaktionen „Beschreibungen erzeugen (AI Central Tools)“."
+
+msgid "Apply all drafts without a [verify] mark"
+msgstr "Alle Entwürfe ohne Markierung [prüfen] übernehmen"
+
+msgid "Product"
+msgstr "Produkt"
+
+msgid "Draft description"
+msgstr "Beschreibungsentwurf"
+
+msgid "Needs your check: confirm or remove the [verify: …] claims in the text."
+msgstr "Braucht Ihre Prüfung: Bestätigen oder entfernen Sie die Angaben mit [prüfen: …] im Text."
+
+msgid "Preview"
+msgstr "Vorschau"
+
+msgid "Apply"
+msgstr "Übernehmen"
+
+msgid "Discard"
+msgstr "Verwerfen"
+
+msgid "Not written"
+msgstr "Nicht geschrieben"
+
+msgid "You cannot edit products."
+msgstr "Sie dürfen keine Produkte bearbeiten."
+
+msgid "Neither Yoast SEO nor Rank Math is active, so no meta description is written and no credit is spent on it."
+msgstr "Weder Yoast SEO noch Rank Math ist aktiv. Daher wird keine Meta-Description geschrieben und dafür kein Guthaben verbraucht."
+
+msgid "Create an API key in your AI Central Tools account at %s and paste it here. The key works with the Pro plan (credits per run) or, when description packs are on sale, with a description pack (one description per product, meta description included). A failed run costs nothing."
+msgstr "Erstellen Sie einen API-Schlüssel in Ihrem AI-Central-Tools-Konto unter %s und fügen Sie ihn hier ein. Der Schlüssel funktioniert mit dem Pro-Tarif (Guthaben pro Durchlauf) oder, sobald Beschreibungspakete angeboten werden, mit einem Beschreibungspaket (eine Beschreibung pro Produkt, Meta-Description inklusive). Ein fehlgeschlagener Durchlauf kostet nichts."
+
+msgid "Also write a meta description. It is saved to Yoast SEO or Rank Math when you update the product. With a description pack it is part of the same description; on the Pro plan it is one more run."
+msgstr "Auch eine Meta-Description schreiben. Sie wird in Yoast SEO oder Rank Math gespeichert, wenn Sie das Produkt aktualisieren. Mit einem Beschreibungspaket gehört sie zur selben Beschreibung; im Pro-Tarif ist sie ein zusätzlicher Durchlauf."
+
+msgid "Plan: %s"
+msgstr "Tarif: %s"
+
+msgid "Descriptions left in your packs: %d"
+msgstr "Verbleibende Beschreibungen in Ihren Paketen: %d"
+
+msgid "Check my account"
+msgstr "Mein Konto prüfen"
+
+msgid "This account has no descriptions left. Buy a description pack (or the Pro plan) at aicentraltools.com."
+msgstr "Dieses Konto hat keine Beschreibungen mehr. Kaufen Sie ein Beschreibungspaket (oder den Pro-Tarif) auf aicentraltools.com."
+
+msgid "Friendly"
+msgstr "Freundlich"
+
+msgid "Professional"
+msgstr "Professionell"
+
+msgid "Premium"
+msgstr "Premium"
+
+msgid "Playful"
+msgstr "Verspielt"
+
+msgid "Technical"
+msgstr "Technisch"
+
+msgid "Plain and short"
+msgstr "Schlicht und kurz"
+
+msgid "Tone"
+msgstr "Tonalität"
+
+msgid "No preference"
+msgstr "Keine Vorgabe"
+
+msgid "Brand voice"
+msgstr "Markenstimme"
+
+msgid "How your shop talks, in a sentence or two, for example: \"A family bakery. Warm, plain words, no superlatives, address the customer informally.\" It is saved once and used for every description. It changes the wording, never the facts."
+msgstr "Wie Ihr Shop spricht, in ein oder zwei Sätzen, zum Beispiel: „Eine Familienbäckerei. Warme, einfache Worte, keine Superlative, Kunden werden geduzt.“ Einmal gespeichert, für jede Beschreibung genutzt. Sie ändert die Formulierung, nie die Fakten."
+
+msgid "Bulk results"
+msgstr "Ergebnisse von Massenaktionen"
+
+msgid "Apply automatically: put descriptions and translations from bulk runs live without the review step. A text with a [verify: …] mark still waits for you, and every replaced text is kept for Undo."
+msgstr "Automatisch übernehmen: Beschreibungen und Übersetzungen aus Massenläufen ohne Prüfschritt live stellen. Ein Text mit [verify: …]-Markierung wartet weiterhin auf Sie, und jeder ersetzte Text wird für „Rückgängig“ aufbewahrt."
+
+msgid "Translations"
+msgstr "Übersetzungen"
+
+msgid "%s is active: product descriptions can be translated into your shop's other languages from the product screen or with a bulk action. Each language is one API call (credits on the Pro plan)."
+msgstr "%s ist aktiv: Produktbeschreibungen lassen sich auf der Produktseite oder per Massenaktion in die anderen Sprachen Ihres Shops übersetzen. Jede Sprache ist ein API-Aufruf (Guthaben im Pro-Tarif)."
+
+msgid "Uses the product name, categories, attributes and short description. You see the new text next to the current one first; Apply puts it into the editor, and nothing is saved until you click Update."
+msgstr "Nutzt Produktname, Kategorien, Eigenschaften und Kurzbeschreibung. Sie sehen den neuen Text zuerst neben dem aktuellen; „Übernehmen“ setzt ihn in den Editor, gespeichert wird erst, wenn Sie auf Aktualisieren klicken."
+
+msgid "Preview: now and after Apply"
+msgstr "Vorschau: jetzt und nach dem Übernehmen"
+
+msgid "Now"
+msgstr "Jetzt"
+
+msgid "After Apply"
+msgstr "Nach dem Übernehmen"
+
+msgid "Earlier descriptions (Undo)"
+msgstr "Frühere Beschreibungen (Rückgängig)"
+
+msgid "(empty)"
+msgstr "(leer)"
+
+msgid "Restore"
+msgstr "Wiederherstellen"
+
+msgid "Translate from the original product (the one in your default language in %s)."
+msgstr "Übersetzen Sie vom Originalprodukt aus (dem in Ihrer Standardsprache in %s)."
+
+msgid "Languages"
+msgstr "Sprachen"
+
+msgid "not available"
+msgstr "nicht verfügbar"
+
+msgid "translation exists: the new text waits as a draft"
+msgstr "Übersetzung vorhanden: der neue Text wartet als Entwurf"
+
+msgid "no translation yet: a draft product is created"
+msgstr "noch keine Übersetzung: ein Produktentwurf wird angelegt"
+
+msgid "no translation yet: create it in your translation plugin first"
+msgstr "noch keine Übersetzung: legen Sie sie zuerst in Ihrem Übersetzungs-Plugin an"
+
+msgid "Translate the description to these languages"
+msgstr "Beschreibung in diese Sprachen übersetzen"
+
+msgid "Translates the saved description, name and short description: click Update first. One API call per language, in the background; results appear under WooCommerce → AI description drafts."
+msgstr "Übersetzt die gespeicherte Beschreibung, den Namen und die Kurzbeschreibung: klicken Sie zuerst auf Aktualisieren. Ein API-Aufruf pro Sprache, im Hintergrund; die Ergebnisse erscheinen unter WooCommerce → KI-Beschreibungsentwürfe."
+
+msgid "Applied in the editor. Click Update to save; the current text is kept for Undo."
+msgstr "Im Editor übernommen. Zum Speichern auf Aktualisieren klicken; der bisherige Text bleibt für „Rückgängig“ erhalten."
+
+msgid "Undo"
+msgstr "Rückgängig"
+
+msgid "The earlier text is back in the editor."
+msgstr "Der frühere Text ist wieder im Editor."
+
+msgid "Discarded. Nothing changed."
+msgstr "Verworfen. Nichts wurde geändert."
+
+msgid "Put this earlier description back now? The current one is kept, so you can undo this too."
+msgstr "Diese frühere Beschreibung jetzt wiederherstellen? Die aktuelle bleibt erhalten, Sie können also auch das rückgängig machen."
+
+msgid "Restored and saved."
+msgstr "Wiederhergestellt und gespeichert."
+
+msgid "Queued. The translations are written in the background; see WooCommerce → AI description drafts."
+msgstr "In der Warteschlange. Die Übersetzungen werden im Hintergrund geschrieben; siehe WooCommerce → KI-Beschreibungsentwürfe."
+
+msgid "Pick at least one language."
+msgstr "Wählen Sie mindestens eine Sprache."
+
+msgid "Only the original product (in the default language) is translated."
+msgstr "Nur das Originalprodukt (in der Standardsprache) wird übersetzt."
+
+msgid "This product type gets no automatic translation draft. Create the translation in your translation plugin first, then translate again."
+msgstr "Für diesen Produkttyp wird kein Übersetzungsentwurf automatisch angelegt. Legen Sie die Übersetzung zuerst in Ihrem Übersetzungs-Plugin an und übersetzen Sie dann erneut."
+
+msgid "The product has no saved description to translate."
+msgstr "Das Produkt hat keine gespeicherte Beschreibung zum Übersetzen."
+
+msgid "AI Central Tools does not write this language."
+msgstr "AI Central Tools schreibt diese Sprache nicht."
+
+msgid "WPML or Polylang is not active (or products are not set as translatable)."
+msgstr "Weder WPML noch Polylang ist aktiv (oder Produkte sind nicht als übersetzbar eingestellt)."
+
+msgid "The translated product could not be created."
+msgstr "Das übersetzte Produkt konnte nicht angelegt werden."
+
+msgid "The text came back empty or in another language. Nothing was charged; try again."
+msgstr "Der Text kam leer oder in einer anderen Sprache zurück. Nichts wurde berechnet; versuchen Sie es erneut."
+
+msgid "That earlier description is no longer there. Reload the page."
+msgstr "Diese frühere Beschreibung gibt es nicht mehr. Laden Sie die Seite neu."
+
+msgid "Translate descriptions to the other languages (AI Central Tools)"
+msgstr "Beschreibungen in die anderen Sprachen übersetzen (AI Central Tools)"
+
+msgid "Generate description (AI)"
+msgstr "Beschreibung erstellen (KI)"
+
+msgid "Current run"
+msgstr "Aktueller Lauf"
+
+msgid "Done %1$d of %2$d. Drafts: %3$d. Applied: %4$d. New translations: %5$d. Unchanged, skipped: %6$d. Not written: %7$d."
+msgstr "Erledigt %1$d von %2$d. Entwürfe: %3$d. Übernommen: %4$d. Neue Übersetzungen: %5$d. Unverändert, übersprungen: %6$d. Nicht geschrieben: %7$d."
+
+msgid "Applied in this run"
+msgstr "In diesem Lauf übernommen"
+
+msgid "The earlier description is back."
+msgstr "Die frühere Beschreibung ist wieder da."
+
+msgid "Apply automatically is on: drafts without a [verify: …] mark are applied as soon as they are written, and the earlier text is kept for Undo. Drafts with a mark wait here."
+msgstr "Automatisch übernehmen ist an: Entwürfe ohne [verify: …]-Markierung werden sofort nach dem Schreiben übernommen, der frühere Text bleibt für „Rückgängig“ erhalten. Entwürfe mit Markierung warten hier."
+
+msgid "Translation of %s"
+msgstr "Übersetzung von %s"
+
+msgid "before a bulk draft was applied"
+msgstr "bevor ein Massenentwurf übernommen wurde"
+
+msgid "before a translation was applied"
+msgstr "bevor eine Übersetzung übernommen wurde"
+
+msgid "before a restore"
+msgstr "vor einer Wiederherstellung"
+
+msgid "before a generated text was saved"
+msgstr "bevor ein erstellter Text gespeichert wurde"
+
+msgid "Quality score: %1$s/100"
+msgstr "Qualitätswert: %1$s/100"
+
+msgid "Nothing to improve."
+msgstr "Nichts zu verbessern."
+
+msgid "Too short (%1$s characters). Aim for at least %2$s."
+msgstr "Zu kurz (%1$s Zeichen). Ziel: mindestens %2$s."
+
+msgid "Too long (%1$s characters). Shops cut descriptions after %2$s."
+msgstr "Zu lang (%1$s Zeichen). Shops kürzen Beschreibungen nach %2$s."
+
+msgid "The product name is missing from the text."
+msgstr "Der Produktname fehlt im Text."
+
+msgid "Facts from your input are not used: %1$s."
+msgstr "Nicht genutzte Angaben aus Ihrer Eingabe: %1$s."
+
+msgid "Remove the placeholder \"%1$s\"."
+msgstr "Entfernen Sie den Platzhalter „%1$s“."
+
+msgid "Remove leftover formatting marks (#, **, `)."
+msgstr "Entfernen Sie übrige Formatierungszeichen (#, **, `)."
+
+msgid "The meta description has %1$s characters. Aim for %2$s–%3$s."
+msgstr "Die Meta-Beschreibung hat %1$s Zeichen. Ziel: %2$s–%3$s."
+
+msgid "Check this claim, your input does not support it: \"%1$s\"."
+msgstr "Prüfen Sie diese Aussage, Ihre Eingabe belegt sie nicht: „%1$s“."
+
+msgid "Split the text into paragraphs or bullet points."
+msgstr "Gliedern Sie den Text in Absätze oder Aufzählungspunkte."

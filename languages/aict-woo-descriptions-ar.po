@@ -1,0 +1,374 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aict-woo-descriptions 2.0.1\n"
+"Language: ar\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=6; plural=(n==0 ? 0 : n==1 ? 1 : n==2 ? 2 : n%100>=3 && n%100<=10 ? 3 : n%100>=11 ? 4 : 5);\n"
+
+msgid "AI Central Tools"
+msgstr "AI Central Tools"
+
+msgid "Settings"
+msgstr "الإعدادات"
+
+msgid "That does not look like an AI Central Tools API key (it starts with aict_)."
+msgstr "لا يبدو هذا مفتاح API من AI Central Tools (يبدأ المفتاح بـ aict_)."
+
+msgid "AI Central Tools – Product Descriptions"
+msgstr "AI Central Tools – أوصاف المنتجات"
+
+msgid "API key"
+msgstr "مفتاح API"
+
+msgid "Leave empty to keep the saved key. Enter - to remove it."
+msgstr "اتركه فارغًا للاحتفاظ بالمفتاح المحفوظ. أدخل - لحذفه."
+
+msgid "Language"
+msgstr "اللغة"
+
+msgid "Same as the site"
+msgstr "مثل لغة الموقع"
+
+msgid "Meta description"
+msgstr "وصف الميتا"
+
+msgid "Add your API key in <a href=\"%s\">WooCommerce → AI Central Tools</a> first."
+msgstr "أضف مفتاح API أولًا في <a href=\"%s\">WooCommerce → AI Central Tools</a>."
+
+msgid "A bulk draft for this product is waiting for review."
+msgstr "توجد مسودة منشأة بشكل جماعي لهذا المنتج بانتظار المراجعة."
+
+msgid "Generate description (AI Central Tools)"
+msgstr "إنشاء الوصف (AI Central Tools)"
+
+msgid "Uses the product name, categories, attributes and short description. The result replaces the description in the editor; nothing is saved until you click Update."
+msgstr "يستخدم اسم المنتج والفئات والسمات والوصف المختصر. تحل النتيجة محل الوصف في المحرر، ولا يُحفظ أي شيء حتى تنقر على تحديث."
+
+msgid "Writing… this takes 5–20 seconds."
+msgstr "جارٍ الكتابة… يستغرق ذلك من 5 إلى 20 ثانية."
+
+msgid "Done. Check the text, then click Update to save."
+msgstr "تم. راجع النص ثم انقر على تحديث لحفظه."
+
+msgid "Credits left: %d"
+msgstr "الأرصدة المتبقية: %d"
+
+msgid "Replace the current description?"
+msgstr "هل تريد استبدال الوصف الحالي؟"
+
+msgid "Could not generate the description."
+msgstr "تعذّر إنشاء الوصف."
+
+msgid "The API key is missing, wrong or revoked. Check it in WooCommerce → AI Central Tools."
+msgstr "مفتاح API مفقود أو غير صحيح أو أُلغي. تحقق منه في WooCommerce → AI Central Tools."
+
+msgid "The API needs a Pro plan or higher on aicentraltools.com."
+msgstr "تتطلب واجهة API خطة Pro أو أعلى على aicentraltools.com."
+
+msgid "Not enough credits in your AI Central Tools account. Buy a credit pack at aicentraltools.com/pricing/."
+msgstr "لا توجد أرصدة كافية في حسابك على AI Central Tools. اشترِ باقة أرصدة من aicentraltools.com/pricing/."
+
+msgid "Too many requests. Wait a minute and try again."
+msgstr "طلبات كثيرة جدًا. انتظر دقيقة ثم حاول مرة أخرى."
+
+msgid "Could not reach aicentraltools.com. Try again."
+msgstr "تعذّر الوصول إلى aicentraltools.com. حاول مرة أخرى."
+
+msgid "The AI Central Tools API is not available right now."
+msgstr "واجهة API الخاصة بـ AI Central Tools غير متاحة حاليًا."
+
+msgid "You cannot edit this product."
+msgstr "لا يمكنك تعديل هذا المنتج."
+
+msgid "Give the product a name first."
+msgstr "أعطِ المنتج اسمًا أولًا."
+
+msgid "Generate descriptions (AI Central Tools)"
+msgstr "إنشاء الأوصاف (AI Central Tools)"
+
+msgid "Regenerate descriptions, also unchanged products (AI Central Tools)"
+msgstr "إعادة إنشاء الأوصاف، بما فيها المنتجات التي لم تتغير (AI Central Tools)"
+
+msgid "AI description drafts"
+msgstr "مسودات الأوصاف بالذكاء الاصطناعي"
+
+msgid "Products queued for descriptions: %d. They are written in the background, a few at a time, and wait as drafts for your review."
+msgstr "المنتجات في قائمة الانتظار: %d. تُكتب الأوصاف في الخلفية، بضعة منتجات في كل مرة، وتنتظر مراجعتك كمسودات."
+
+msgid "Still in the queue: %d."
+msgstr "المتبقي في قائمة الانتظار: %d."
+
+msgid "Drafts ready for review: %d."
+msgstr "مسودات جاهزة للمراجعة: %d."
+
+msgid "Drafts that need your check: %d."
+msgstr "مسودات تحتاج إلى تحققك: %d."
+
+msgid "The queue stopped:"
+msgstr "توقفت قائمة الانتظار:"
+
+msgid "Review drafts"
+msgstr "مراجعة المسودات"
+
+msgid "Applied: %1$d. Kept for your check: %2$d."
+msgstr "تم التطبيق: %1$d. محفوظة لتحققك: %2$d."
+
+msgid "Each draft waits here until you apply it; the live product description does not change before that. Edit the text if needed. A draft with a [verify: …] mark cannot be applied until you confirm or remove the claim."
+msgstr "تنتظر كل مسودة هنا حتى تطبّقها، ولا يتغير وصف المنتج في المتجر قبل ذلك. عدّل النص إذا لزم الأمر. لا يمكن تطبيق مسودة تحمل العلامة [verify: …] حتى تؤكد الادعاء أو تحذفه."
+
+msgid "No drafts are waiting. Select products in Products and choose Generate descriptions (AI Central Tools) in Bulk actions."
+msgstr "لا توجد مسودات بالانتظار. حدد المنتجات في المنتجات واختر إنشاء الأوصاف (AI Central Tools) من الإجراءات الجماعية."
+
+msgid "Apply all drafts without a [verify] mark"
+msgstr "تطبيق جميع المسودات التي لا تحمل العلامة [verify]"
+
+msgid "Product"
+msgstr "المنتج"
+
+msgid "Draft description"
+msgstr "مسودة الوصف"
+
+msgid "Needs your check: confirm or remove the [verify: …] claims in the text."
+msgstr "يحتاج إلى تحققك: أكّد أو احذف الادعاءات المعلَّمة بـ [verify: …] في النص."
+
+msgid "Preview"
+msgstr "معاينة"
+
+msgid "Apply"
+msgstr "تطبيق"
+
+msgid "Discard"
+msgstr "تجاهل"
+
+msgid "Not written"
+msgstr "لم يُكتب"
+
+msgid "You cannot edit products."
+msgstr "لا يمكنك تعديل المنتجات."
+
+msgid "Neither Yoast SEO nor Rank Math is active, so no meta description is written and no credit is spent on it."
+msgstr "لا يعمل Yoast SEO ولا Rank Math، لذلك لا يُكتب وصف ميتا ولا تُنفق عليه أي أرصدة."
+
+msgid "Create an API key in your AI Central Tools account at %s and paste it here. The key works with the Pro plan (credits per run) or, when description packs are on sale, with a description pack (one description per product, meta description included). A failed run costs nothing."
+msgstr "أنشئ مفتاح API في حسابك على AI Central Tools عبر %s والصقه هنا. يعمل المفتاح مع خطة Pro (أرصدة لكل تشغيل) أو، عندما تكون باقات الأوصاف متاحة للبيع، مع باقة أوصاف (وصف واحد لكل منتج، يشمل وصف الميتا). التشغيل الفاشل لا يكلّف شيئًا."
+
+msgid "Also write a meta description. It is saved to Yoast SEO or Rank Math when you update the product. With a description pack it is part of the same description; on the Pro plan it is one more run."
+msgstr "اكتب أيضًا وصف ميتا. يُحفظ في Yoast SEO أو Rank Math عند تحديث المنتج. مع باقة الأوصاف يكون جزءًا من الوصف نفسه؛ وفي خطة Pro يكون تشغيلًا إضافيًا واحدًا."
+
+msgid "Plan: %s"
+msgstr "الخطة: %s"
+
+msgid "Descriptions left in your packs: %d"
+msgstr "الأوصاف المتبقية في باقاتك: %d"
+
+msgid "Check my account"
+msgstr "التحقق من حسابي"
+
+msgid "This account has no descriptions left. Buy a description pack (or the Pro plan) at aicentraltools.com."
+msgstr "لم يعد في هذا الحساب أي أوصاف. اشترِ باقة أوصاف (أو خطة Pro) من aicentraltools.com."
+
+msgid "Friendly"
+msgstr "ودود"
+
+msgid "Professional"
+msgstr "احترافي"
+
+msgid "Premium"
+msgstr "فاخر"
+
+msgid "Playful"
+msgstr "مرح"
+
+msgid "Technical"
+msgstr "تقني"
+
+msgid "Plain and short"
+msgstr "بسيط وقصير"
+
+msgid "Tone"
+msgstr "النبرة"
+
+msgid "No preference"
+msgstr "بلا تفضيل"
+
+msgid "Brand voice"
+msgstr "صوت العلامة التجارية"
+
+msgid "How your shop talks, in a sentence or two, for example: \"A family bakery. Warm, plain words, no superlatives, address the customer informally.\" It is saved once and used for every description. It changes the wording, never the facts."
+msgstr "كيف يتحدث متجرك، في جملة أو جملتين، مثلًا: «مخبز عائلي. كلمات دافئة وبسيطة، بلا مبالغات، ونخاطب العميل بودّ.» يُحفظ مرة واحدة ويُستخدم في كل وصف. يغيّر الصياغة، ولا يغيّر الحقائق أبدًا."
+
+msgid "Bulk results"
+msgstr "نتائج المعالجة الجماعية"
+
+msgid "Apply automatically: put descriptions and translations from bulk runs live without the review step. A text with a [verify: …] mark still waits for you, and every replaced text is kept for Undo."
+msgstr "التطبيق تلقائيًا: نشر الأوصاف والترجمات الناتجة عن التشغيل الجماعي دون خطوة المراجعة. يبقى النص الذي يحمل علامة [verify: …] بانتظارك، ويُحفظ كل نص مستبدَل للتراجع."
+
+msgid "Translations"
+msgstr "الترجمات"
+
+msgid "%s is active: product descriptions can be translated into your shop's other languages from the product screen or with a bulk action. Each language is one API call (credits on the Pro plan)."
+msgstr "%s مفعّل: يمكن ترجمة أوصاف المنتجات إلى لغات متجرك الأخرى من شاشة المنتج أو بإجراء جماعي. كل لغة طلب API واحد (أرصدة في خطة Pro)."
+
+msgid "Uses the product name, categories, attributes and short description. You see the new text next to the current one first; Apply puts it into the editor, and nothing is saved until you click Update."
+msgstr "يستخدم اسم المنتج والتصنيفات والسمات والوصف المختصر. ترى النص الجديد أولًا بجانب النص الحالي؛ يضعه زر «تطبيق» في المحرر، ولا يُحفظ شيء حتى تنقر على «تحديث»."
+
+msgid "Preview: now and after Apply"
+msgstr "معاينة: الآن وبعد التطبيق"
+
+msgid "Now"
+msgstr "الآن"
+
+msgid "After Apply"
+msgstr "بعد التطبيق"
+
+msgid "Earlier descriptions (Undo)"
+msgstr "الأوصاف السابقة (تراجع)"
+
+msgid "(empty)"
+msgstr "(فارغ)"
+
+msgid "Restore"
+msgstr "استعادة"
+
+msgid "Translate from the original product (the one in your default language in %s)."
+msgstr "ترجم من المنتج الأصلي (المنتج باللغة الافتراضية في %s)."
+
+msgid "Languages"
+msgstr "اللغات"
+
+msgid "not available"
+msgstr "غير متاح"
+
+msgid "translation exists: the new text waits as a draft"
+msgstr "الترجمة موجودة: ينتظر النص الجديد كمسودة"
+
+msgid "no translation yet: a draft product is created"
+msgstr "لا توجد ترجمة بعد: سيُنشأ منتج مسودة"
+
+msgid "no translation yet: create it in your translation plugin first"
+msgstr "لا توجد ترجمة بعد: أنشئها أولًا في إضافة الترجمة"
+
+msgid "Translate the description to these languages"
+msgstr "ترجمة الوصف إلى هذه اللغات"
+
+msgid "Translates the saved description, name and short description: click Update first. One API call per language, in the background; results appear under WooCommerce → AI description drafts."
+msgstr "يترجم الوصف المحفوظ والاسم والوصف المختصر: انقر على «تحديث» أولًا. طلب API واحد لكل لغة، في الخلفية؛ تظهر النتائج في WooCommerce ← مسودات الأوصاف بالذكاء الاصطناعي."
+
+msgid "Applied in the editor. Click Update to save; the current text is kept for Undo."
+msgstr "طُبّق في المحرر. انقر على «تحديث» للحفظ؛ يُحفظ النص الحالي للتراجع."
+
+msgid "Undo"
+msgstr "تراجع"
+
+msgid "The earlier text is back in the editor."
+msgstr "عاد النص السابق إلى المحرر."
+
+msgid "Discarded. Nothing changed."
+msgstr "تم التجاهل. لم يتغير شيء."
+
+msgid "Put this earlier description back now? The current one is kept, so you can undo this too."
+msgstr "هل تريد إعادة هذا الوصف السابق الآن؟ يُحفظ الوصف الحالي، لذا يمكنك التراجع عن هذا أيضًا."
+
+msgid "Restored and saved."
+msgstr "تمت الاستعادة والحفظ."
+
+msgid "Queued. The translations are written in the background; see WooCommerce → AI description drafts."
+msgstr "أُضيف إلى قائمة الانتظار. تُكتب الترجمات في الخلفية؛ راجع WooCommerce ← مسودات الأوصاف بالذكاء الاصطناعي."
+
+msgid "Pick at least one language."
+msgstr "اختر لغة واحدة على الأقل."
+
+msgid "Only the original product (in the default language) is translated."
+msgstr "يُترجم المنتج الأصلي فقط (باللغة الافتراضية)."
+
+msgid "This product type gets no automatic translation draft. Create the translation in your translation plugin first, then translate again."
+msgstr "لا يحصل هذا النوع من المنتجات على مسودة ترجمة تلقائية. أنشئ الترجمة أولًا في إضافة الترجمة، ثم ترجم مرة أخرى."
+
+msgid "The product has no saved description to translate."
+msgstr "لا يحتوي المنتج على وصف محفوظ لترجمته."
+
+msgid "AI Central Tools does not write this language."
+msgstr "لا يكتب AI Central Tools بهذه اللغة."
+
+msgid "WPML or Polylang is not active (or products are not set as translatable)."
+msgstr "لا WPML ولا Polylang مفعّل (أو أن المنتجات غير مضبوطة كقابلة للترجمة)."
+
+msgid "The translated product could not be created."
+msgstr "تعذّر إنشاء المنتج المترجم."
+
+msgid "The text came back empty or in another language. Nothing was charged; try again."
+msgstr "عاد النص فارغًا أو بلغة أخرى. لم يُخصم شيء؛ حاول مرة أخرى."
+
+msgid "That earlier description is no longer there. Reload the page."
+msgstr "هذا الوصف السابق لم يعد موجودًا. أعد تحميل الصفحة."
+
+msgid "Translate descriptions to the other languages (AI Central Tools)"
+msgstr "ترجمة الأوصاف إلى اللغات الأخرى (AI Central Tools)"
+
+msgid "Generate description (AI)"
+msgstr "إنشاء وصف (ذكاء اصطناعي)"
+
+msgid "Current run"
+msgstr "التشغيل الحالي"
+
+msgid "Done %1$d of %2$d. Drafts: %3$d. Applied: %4$d. New translations: %5$d. Unchanged, skipped: %6$d. Not written: %7$d."
+msgstr "اكتمل %1$d من %2$d. المسودات: %3$d. المطبّقة: %4$d. ترجمات جديدة: %5$d. بلا تغيير، تم تخطيها: %6$d. لم تُكتب: %7$d."
+
+msgid "Applied in this run"
+msgstr "المطبّقة في هذا التشغيل"
+
+msgid "The earlier description is back."
+msgstr "عاد الوصف السابق."
+
+msgid "Apply automatically is on: drafts without a [verify: …] mark are applied as soon as they are written, and the earlier text is kept for Undo. Drafts with a mark wait here."
+msgstr "التطبيق التلقائي مفعّل: تُطبّق المسودات التي لا تحمل علامة [verify: …] فور كتابتها، ويُحفظ النص السابق للتراجع. تنتظر المسودات التي تحمل علامة هنا."
+
+msgid "Translation of %s"
+msgstr "ترجمة %s"
+
+msgid "before a bulk draft was applied"
+msgstr "قبل تطبيق مسودة جماعية"
+
+msgid "before a translation was applied"
+msgstr "قبل تطبيق ترجمة"
+
+msgid "before a restore"
+msgstr "قبل الاستعادة"
+
+msgid "before a generated text was saved"
+msgstr "قبل حفظ نص مُنشأ"
+
+msgid "Quality score: %1$s/100"
+msgstr "درجة الجودة: %1$s/100"
+
+msgid "Nothing to improve."
+msgstr "لا شيء يحتاج إلى تحسين."
+
+msgid "Too short (%1$s characters). Aim for at least %2$s."
+msgstr "قصير جدًا (%1$s حرفًا). استهدف %2$s على الأقل."
+
+msgid "Too long (%1$s characters). Shops cut descriptions after %2$s."
+msgstr "طويل جدًا (%1$s حرفًا). تقطع المتاجر الوصف بعد %2$s."
+
+msgid "The product name is missing from the text."
+msgstr "اسم المنتج غير موجود في النص."
+
+msgid "Facts from your input are not used: %1$s."
+msgstr "معلومات من مدخلاتك لم تُستخدم: %1$s."
+
+msgid "Remove the placeholder \"%1$s\"."
+msgstr "احذف النص المؤقت «%1$s»."
+
+msgid "Remove leftover formatting marks (#, **, `)."
+msgstr "احذف علامات التنسيق المتبقية (#، **، `)."
+
+msgid "The meta description has %1$s characters. Aim for %2$s–%3$s."
+msgstr "الوصف التعريفي فيه %1$s حرفًا. استهدف %2$s–%3$s."
+
+msgid "Check this claim, your input does not support it: \"%1$s\"."
+msgstr "تحقق من هذا الادعاء، مدخلاتك لا تدعمه: «%1$s»."
+
+msgid "Split the text into paragraphs or bullet points."
+msgstr "قسّم النص إلى فقرات أو نقاط."

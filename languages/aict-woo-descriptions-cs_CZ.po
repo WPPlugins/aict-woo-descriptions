@@ -1,0 +1,375 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aict-woo-descriptions 2.0.1\n"
+"Language: cs_CZ\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "AI Central Tools"
+msgstr "AI Central Tools"
+
+msgid "Settings"
+msgstr "Nastavení"
+
+msgid "That does not look like an AI Central Tools API key (it starts with aict_)."
+msgstr "Tohle nevypadá jako API klíč AI Central Tools (začíná na aict_)."
+
+msgid "AI Central Tools – Product Descriptions"
+msgstr "AI Central Tools – popisky produktů"
+
+msgid "API key"
+msgstr "API klíč"
+
+msgid "Leave empty to keep the saved key. Enter - to remove it."
+msgstr "Nechte prázdné, pokud chcete ponechat uložený klíč. Zadejte - pro jeho odstranění."
+
+msgid "Language"
+msgstr "Jazyk"
+
+msgid "Same as the site"
+msgstr "Stejný jako web"
+
+msgid "Meta description"
+msgstr "Meta popis"
+
+msgid "Add your API key in <a href=\"%s\">WooCommerce → AI Central Tools</a> first."
+msgstr "Nejdřív přidejte API klíč v <a href=\"%s\">WooCommerce → AI Central Tools</a>."
+
+msgid "Generate description (AI Central Tools)"
+msgstr "Vygenerovat popisek (AI Central Tools)"
+
+msgid "Uses the product name, categories, attributes and short description. The result replaces the description in the editor; nothing is saved until you click Update."
+msgstr "Použije název produktu, kategorie, vlastnosti a krátký popis. Výsledek nahradí popis v editoru; nic se neuloží, dokud nekliknete na Aktualizovat."
+
+msgid "Writing… this takes 5–20 seconds."
+msgstr "Píšu… trvá to 5–20 sekund."
+
+msgid "Done. Check the text, then click Update to save."
+msgstr "Hotovo. Zkontrolujte text a uložte ho tlačítkem Aktualizovat."
+
+msgid "Credits left: %d"
+msgstr "Zbývá kreditů: %d"
+
+msgid "Replace the current description?"
+msgstr "Nahradit současný popis?"
+
+msgid "Could not generate the description."
+msgstr "Popisek se nepodařilo vygenerovat."
+
+msgid "The API key is missing, wrong or revoked. Check it in WooCommerce → AI Central Tools."
+msgstr "API klíč chybí, je špatně nebo byl zrušen. Zkontrolujte ho ve WooCommerce → AI Central Tools."
+
+msgid "The API needs a Pro plan or higher on aicentraltools.com."
+msgstr "API vyžaduje na aicentraltools.com tarif Pro nebo vyšší."
+
+msgid "Not enough credits in your AI Central Tools account. Buy a credit pack at aicentraltools.com/pricing/."
+msgstr "Ve vašem účtu AI Central Tools není dost kreditů. Balíček kreditů koupíte na aicentraltools.com/pricing/."
+
+msgid "Too many requests. Wait a minute and try again."
+msgstr "Příliš mnoho požadavků. Počkejte minutu a zkuste to znovu."
+
+msgid "Could not reach aicentraltools.com. Try again."
+msgstr "Nepodařilo se spojit s aicentraltools.com. Zkuste to znovu."
+
+msgid "The AI Central Tools API is not available right now."
+msgstr "API AI Central Tools teď není dostupné."
+
+msgid "You cannot edit this product."
+msgstr "Tento produkt nemůžete upravovat."
+
+msgid "Give the product a name first."
+msgstr "Nejdřív produkt pojmenujte."
+
+
+msgid "A bulk draft for this product is waiting for review."
+msgstr "Pro tento produkt čeká hromadně vytvořený koncept na kontrolu."
+
+msgid "Generate descriptions (AI Central Tools)"
+msgstr "Vygenerovat popisky (AI Central Tools)"
+
+msgid "Regenerate descriptions, also unchanged products (AI Central Tools)"
+msgstr "Vygenerovat popisky znovu, i u nezměněných produktů (AI Central Tools)"
+
+msgid "AI description drafts"
+msgstr "AI koncepty popisků"
+
+msgid "Products queued for descriptions: %d. They are written in the background, a few at a time, and wait as drafts for your review."
+msgstr "Produkty zařazené do fronty: %d. Popisky se píší na pozadí po několika najednou a čekají jako koncepty na vaši kontrolu."
+
+msgid "Still in the queue: %d."
+msgstr "Ve frontě ještě zbývá: %d."
+
+msgid "Drafts ready for review: %d."
+msgstr "Koncepty připravené ke kontrole: %d."
+
+msgid "Drafts that need your check: %d."
+msgstr "Koncepty, které potřebují vaši kontrolu: %d."
+
+msgid "The queue stopped:"
+msgstr "Fronta se zastavila:"
+
+msgid "Review drafts"
+msgstr "Zkontrolovat koncepty"
+
+msgid "Applied: %1$d. Kept for your check: %2$d."
+msgstr "Použito: %1$d. Ponecháno k vaší kontrole: %2$d."
+
+msgid "Each draft waits here until you apply it; the live product description does not change before that. Edit the text if needed. A draft with a [verify: …] mark cannot be applied until you confirm or remove the claim."
+msgstr "Každý koncept tu čeká, dokud ho nepoužijete; do té doby se popis produktu v obchodě nemění. Text můžete upravit. Koncept se značkou [ověřte: …] nelze použít, dokud tvrzení nepotvrdíte nebo nesmažete."
+
+msgid "No drafts are waiting. Select products in Products and choose Generate descriptions (AI Central Tools) in Bulk actions."
+msgstr "Žádné koncepty nečekají. V Produktech vyberte produkty a v Hromadných akcích zvolte Vygenerovat popisky (AI Central Tools)."
+
+msgid "Apply all drafts without a [verify] mark"
+msgstr "Použít všechny koncepty bez značky [ověřte]"
+
+msgid "Product"
+msgstr "Produkt"
+
+msgid "Draft description"
+msgstr "Koncept popisku"
+
+msgid "Needs your check: confirm or remove the [verify: …] claims in the text."
+msgstr "Potřebuje vaši kontrolu: potvrďte nebo smažte v textu tvrzení [ověřte: …]."
+
+msgid "Preview"
+msgstr "Náhled"
+
+msgid "Apply"
+msgstr "Použít"
+
+msgid "Discard"
+msgstr "Zahodit"
+
+msgid "Not written"
+msgstr "Nenapsáno"
+
+msgid "You cannot edit products."
+msgstr "Nemáte oprávnění upravovat produkty."
+
+msgid "Neither Yoast SEO nor Rank Math is active, so no meta description is written and no credit is spent on it."
+msgstr "Není aktivní Yoast SEO ani Rank Math, proto se meta popis nepíše a neutrácejí se za něj žádné kredity."
+
+msgid "Create an API key in your AI Central Tools account at %s and paste it here. The key works with the Pro plan (credits per run) or, when description packs are on sale, with a description pack (one description per product, meta description included). A failed run costs nothing."
+msgstr "Vytvořte si API klíč ve svém účtu AI Central Tools na %s a vložte ho sem. Klíč funguje s tarifem Pro (kredity za každé spuštění), nebo, pokud se balíčky popisků prodávají, s balíčkem popisků (jeden popisek na produkt, meta popis v ceně). Nepovedené spuštění nic nestojí."
+
+msgid "Also write a meta description. It is saved to Yoast SEO or Rank Math when you update the product. With a description pack it is part of the same description; on the Pro plan it is one more run."
+msgstr "Napsat i meta popis. Uloží se do Yoast SEO nebo Rank Math, když produkt aktualizujete. S balíčkem popisků je součástí téhož popisku; v tarifu Pro je to jedno spuštění navíc."
+
+msgid "Plan: %s"
+msgstr "Tarif: %s"
+
+msgid "Descriptions left in your packs: %d"
+msgstr "Zbývá popisků v balíčcích: %d"
+
+msgid "Check my account"
+msgstr "Zkontrolovat můj účet"
+
+msgid "This account has no descriptions left. Buy a description pack (or the Pro plan) at aicentraltools.com."
+msgstr "Tento účet už nemá žádné popisky. Kupte si balíček popisků (nebo tarif Pro) na aicentraltools.com."
+
+msgid "Friendly"
+msgstr "Přátelský"
+
+msgid "Professional"
+msgstr "Profesionální"
+
+msgid "Premium"
+msgstr "Prémiový"
+
+msgid "Playful"
+msgstr "Hravý"
+
+msgid "Technical"
+msgstr "Technický"
+
+msgid "Plain and short"
+msgstr "Jednoduchý a stručný"
+
+msgid "Tone"
+msgstr "Tón"
+
+msgid "No preference"
+msgstr "Bez preference"
+
+msgid "Brand voice"
+msgstr "Hlas značky"
+
+msgid "How your shop talks, in a sentence or two, for example: \"A family bakery. Warm, plain words, no superlatives, address the customer informally.\" It is saved once and used for every description. It changes the wording, never the facts."
+msgstr "Jak váš obchod mluví, jednou či dvěma větami, například: „Rodinná pekárna. Vřelá, jednoduchá slova, žádné superlativy, zákazníkovi tykáme.“ Uloží se jednou a použije se pro každý popis. Mění formulaci, nikdy fakta."
+
+msgid "Bulk results"
+msgstr "Výsledky hromadného generování"
+
+msgid "Apply automatically: put descriptions and translations from bulk runs live without the review step. A text with a [verify: …] mark still waits for you, and every replaced text is kept for Undo."
+msgstr "Použít automaticky: popisy a překlady z hromadných běhů se zveřejní bez kontroly. Text se značkou [verify: …] na vás stále počká a každý nahrazený text zůstane uložen pro Zpět."
+
+msgid "Translations"
+msgstr "Překlady"
+
+msgid "%s is active: product descriptions can be translated into your shop's other languages from the product screen or with a bulk action. Each language is one API call (credits on the Pro plan)."
+msgstr "%s je aktivní: popisy produktů lze přeložit do dalších jazyků obchodu z obrazovky produktu nebo hromadnou akcí. Každý jazyk je jedno volání API (kredity v plánu Pro)."
+
+msgid "Uses the product name, categories, attributes and short description. You see the new text next to the current one first; Apply puts it into the editor, and nothing is saved until you click Update."
+msgstr "Použije název produktu, kategorie, vlastnosti a krátký popis. Nejdřív uvidíte nový text vedle současného; Použít ho vloží do editoru a nic se neuloží, dokud nekliknete na Aktualizovat."
+
+msgid "Preview: now and after Apply"
+msgstr "Náhled: teď a po použití"
+
+msgid "Now"
+msgstr "Teď"
+
+msgid "After Apply"
+msgstr "Po použití"
+
+msgid "Earlier descriptions (Undo)"
+msgstr "Dřívější popisy (Zpět)"
+
+msgid "(empty)"
+msgstr "(prázdné)"
+
+msgid "Restore"
+msgstr "Obnovit"
+
+msgid "Translate from the original product (the one in your default language in %s)."
+msgstr "Překládejte z původního produktu (toho ve výchozím jazyce v %s)."
+
+msgid "Languages"
+msgstr "Jazyky"
+
+msgid "not available"
+msgstr "není k dispozici"
+
+msgid "translation exists: the new text waits as a draft"
+msgstr "překlad existuje: nový text počká jako koncept"
+
+msgid "no translation yet: a draft product is created"
+msgstr "překlad zatím není: vytvoří se koncept produktu"
+
+msgid "no translation yet: create it in your translation plugin first"
+msgstr "překlad zatím není: nejdřív ho vytvořte ve svém překladovém pluginu"
+
+msgid "Translate the description to these languages"
+msgstr "Přeložit popis do těchto jazyků"
+
+msgid "Translates the saved description, name and short description: click Update first. One API call per language, in the background; results appear under WooCommerce → AI description drafts."
+msgstr "Přeloží uložený popis, název a krátký popis: nejdřív klikněte na Aktualizovat. Jedno volání API na jazyk, na pozadí; výsledky najdete v WooCommerce → AI koncepty popisků."
+
+msgid "Applied in the editor. Click Update to save; the current text is kept for Undo."
+msgstr "Použito v editoru. Uložte tlačítkem Aktualizovat; současný text zůstane uložen pro Zpět."
+
+msgid "Undo"
+msgstr "Zpět"
+
+msgid "The earlier text is back in the editor."
+msgstr "Dřívější text je zpět v editoru."
+
+msgid "Discarded. Nothing changed."
+msgstr "Zahozeno. Nic se nezměnilo."
+
+msgid "Put this earlier description back now? The current one is kept, so you can undo this too."
+msgstr "Vrátit tento dřívější popis hned teď? Současný zůstane uložen, takže i tohle půjde vrátit."
+
+msgid "Restored and saved."
+msgstr "Obnoveno a uloženo."
+
+msgid "Queued. The translations are written in the background; see WooCommerce → AI description drafts."
+msgstr "Zařazeno do fronty. Překlady se píší na pozadí; viz WooCommerce → AI koncepty popisků."
+
+msgid "Pick at least one language."
+msgstr "Vyberte aspoň jeden jazyk."
+
+msgid "Only the original product (in the default language) is translated."
+msgstr "Překládá se jen původní produkt (ve výchozím jazyce)."
+
+msgid "This product type gets no automatic translation draft. Create the translation in your translation plugin first, then translate again."
+msgstr "U tohoto typu produktu se koncept překladu nevytváří automaticky. Nejdřív vytvořte překlad ve svém překladovém pluginu, pak překládejte znovu."
+
+msgid "The product has no saved description to translate."
+msgstr "Produkt nemá uložený popis k překladu."
+
+msgid "AI Central Tools does not write this language."
+msgstr "AI Central Tools v tomto jazyce nepíše."
+
+msgid "WPML or Polylang is not active (or products are not set as translatable)."
+msgstr "WPML ani Polylang není aktivní (nebo produkty nejsou nastavené jako přeložitelné)."
+
+msgid "The translated product could not be created."
+msgstr "Přeložený produkt se nepodařilo vytvořit."
+
+msgid "The text came back empty or in another language. Nothing was charged; try again."
+msgstr "Text se vrátil prázdný nebo v jiném jazyce. Nic se neúčtovalo; zkuste to znovu."
+
+msgid "That earlier description is no longer there. Reload the page."
+msgstr "Tento dřívější popis už neexistuje. Načtěte stránku znovu."
+
+msgid "Translate descriptions to the other languages (AI Central Tools)"
+msgstr "Přeložit popisy do dalších jazyků (AI Central Tools)"
+
+msgid "Generate description (AI)"
+msgstr "Generovat popis (AI)"
+
+msgid "Current run"
+msgstr "Aktuální běh"
+
+msgid "Done %1$d of %2$d. Drafts: %3$d. Applied: %4$d. New translations: %5$d. Unchanged, skipped: %6$d. Not written: %7$d."
+msgstr "Hotovo %1$d z %2$d. Koncepty: %3$d. Použito: %4$d. Nové překlady: %5$d. Beze změny, přeskočeno: %6$d. Nenapsáno: %7$d."
+
+msgid "Applied in this run"
+msgstr "Použito v tomto běhu"
+
+msgid "The earlier description is back."
+msgstr "Dřívější popis je zpět."
+
+msgid "Apply automatically is on: drafts without a [verify: …] mark are applied as soon as they are written, and the earlier text is kept for Undo. Drafts with a mark wait here."
+msgstr "Automatické použití je zapnuté: koncepty bez značky [verify: …] se použijí hned po napsání a dřívější text zůstane uložen pro Zpět. Koncepty se značkou čekají tady."
+
+msgid "Translation of %s"
+msgstr "Překlad produktu %s"
+
+msgid "before a bulk draft was applied"
+msgstr "před použitím hromadného konceptu"
+
+msgid "before a translation was applied"
+msgstr "před použitím překladu"
+
+msgid "before a restore"
+msgstr "před obnovením"
+
+msgid "before a generated text was saved"
+msgstr "před uložením vygenerovaného textu"
+
+msgid "Quality score: %1$s/100"
+msgstr "Skóre kvality: %1$s/100"
+
+msgid "Nothing to improve."
+msgstr "Není co zlepšit."
+
+msgid "Too short (%1$s characters). Aim for at least %2$s."
+msgstr "Příliš krátké (%1$s znaků). Cílem je alespoň %2$s."
+
+msgid "Too long (%1$s characters). Shops cut descriptions after %2$s."
+msgstr "Příliš dlouhé (%1$s znaků). Obchody popis za %2$s znaky ořežou."
+
+msgid "The product name is missing from the text."
+msgstr "V textu chybí název produktu."
+
+msgid "Facts from your input are not used: %1$s."
+msgstr "Nevyužité údaje ze zadání: %1$s."
+
+msgid "Remove the placeholder \"%1$s\"."
+msgstr "Odstraňte zástupný text „%1$s“."
+
+msgid "Remove leftover formatting marks (#, **, `)."
+msgstr "Odstraňte zbylé formátovací značky (#, **, `)."
+
+msgid "The meta description has %1$s characters. Aim for %2$s–%3$s."
+msgstr "Meta popis má %1$s znaků. Cílem je %2$s–%3$s."
+
+msgid "Check this claim, your input does not support it: \"%1$s\"."
+msgstr "Ověřte toto tvrzení, zadání ho nepodporuje: „%1$s“."
+
+msgid "Split the text into paragraphs or bullet points."
+msgstr "Rozdělte text do odstavců nebo odrážek."

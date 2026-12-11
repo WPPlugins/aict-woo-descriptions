@@ -1,0 +1,374 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aict-woo-descriptions 2.0.1\n"
+"Language: tr_TR\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "AI Central Tools"
+msgstr "AI Central Tools"
+
+msgid "Settings"
+msgstr "Ayarlar"
+
+msgid "That does not look like an AI Central Tools API key (it starts with aict_)."
+msgstr "Bu bir AI Central Tools API anahtarına benzemiyor (anahtar aict_ ile başlar)."
+
+msgid "AI Central Tools – Product Descriptions"
+msgstr "AI Central Tools – Ürün Açıklamaları"
+
+msgid "API key"
+msgstr "API anahtarı"
+
+msgid "Leave empty to keep the saved key. Enter - to remove it."
+msgstr "Kayıtlı anahtarı korumak için boş bırakın. Silmek için - girin."
+
+msgid "Language"
+msgstr "Dil"
+
+msgid "Same as the site"
+msgstr "Siteyle aynı"
+
+msgid "Meta description"
+msgstr "Meta açıklama"
+
+msgid "Add your API key in <a href=\"%s\">WooCommerce → AI Central Tools</a> first."
+msgstr "Önce API anahtarınızı <a href=\"%s\">WooCommerce → AI Central Tools</a> bölümüne ekleyin."
+
+msgid "A bulk draft for this product is waiting for review."
+msgstr "Bu ürün için toplu oluşturulmuş bir taslak incelenmeyi bekliyor."
+
+msgid "Generate description (AI Central Tools)"
+msgstr "Açıklama oluştur (AI Central Tools)"
+
+msgid "Uses the product name, categories, attributes and short description. The result replaces the description in the editor; nothing is saved until you click Update."
+msgstr "Ürün adını, kategorileri, nitelikleri ve kısa açıklamayı kullanır. Sonuç düzenleyicideki açıklamanın yerine geçer; Güncelle'ye tıklayana kadar hiçbir şey kaydedilmez."
+
+msgid "Writing… this takes 5–20 seconds."
+msgstr "Yazılıyor… bu 5–20 saniye sürer."
+
+msgid "Done. Check the text, then click Update to save."
+msgstr "Tamam. Metni kontrol edin, ardından kaydetmek için Güncelle'ye tıklayın."
+
+msgid "Credits left: %d"
+msgstr "Kalan kredi: %d"
+
+msgid "Replace the current description?"
+msgstr "Mevcut açıklama değiştirilsin mi?"
+
+msgid "Could not generate the description."
+msgstr "Açıklama oluşturulamadı."
+
+msgid "The API key is missing, wrong or revoked. Check it in WooCommerce → AI Central Tools."
+msgstr "API anahtarı eksik, hatalı veya iptal edilmiş. WooCommerce → AI Central Tools bölümünden kontrol edin."
+
+msgid "The API needs a Pro plan or higher on aicentraltools.com."
+msgstr "API, aicentraltools.com üzerinde Pro paket veya üstünü gerektirir."
+
+msgid "Not enough credits in your AI Central Tools account. Buy a credit pack at aicentraltools.com/pricing/."
+msgstr "AI Central Tools hesabınızda yeterli kredi yok. aicentraltools.com/pricing/ adresinden kredi paketi satın alın."
+
+msgid "Too many requests. Wait a minute and try again."
+msgstr "Çok fazla istek. Bir dakika bekleyip tekrar deneyin."
+
+msgid "Could not reach aicentraltools.com. Try again."
+msgstr "aicentraltools.com adresine ulaşılamadı. Tekrar deneyin."
+
+msgid "The AI Central Tools API is not available right now."
+msgstr "AI Central Tools API'si şu anda kullanılamıyor."
+
+msgid "You cannot edit this product."
+msgstr "Bu ürünü düzenleyemezsiniz."
+
+msgid "Give the product a name first."
+msgstr "Önce ürüne bir ad verin."
+
+msgid "Generate descriptions (AI Central Tools)"
+msgstr "Açıklamaları oluştur (AI Central Tools)"
+
+msgid "Regenerate descriptions, also unchanged products (AI Central Tools)"
+msgstr "Açıklamaları yeniden oluştur, değişmemiş ürünler dahil (AI Central Tools)"
+
+msgid "AI description drafts"
+msgstr "Yapay zekâ açıklama taslakları"
+
+msgid "Products queued for descriptions: %d. They are written in the background, a few at a time, and wait as drafts for your review."
+msgstr "Kuyruktaki ürünler: %d. Açıklamalar arka planda, birkaç ürün birden yazılır ve incelemeniz için taslak olarak bekler."
+
+msgid "Still in the queue: %d."
+msgstr "Kuyrukta kalan: %d."
+
+msgid "Drafts ready for review: %d."
+msgstr "İncelemeye hazır taslaklar: %d."
+
+msgid "Drafts that need your check: %d."
+msgstr "Kontrolünüzü bekleyen taslaklar: %d."
+
+msgid "The queue stopped:"
+msgstr "Kuyruk durdu:"
+
+msgid "Review drafts"
+msgstr "Taslakları incele"
+
+msgid "Applied: %1$d. Kept for your check: %2$d."
+msgstr "Uygulanan: %1$d. Kontrolünüz için bekletilen: %2$d."
+
+msgid "Each draft waits here until you apply it; the live product description does not change before that. Edit the text if needed. A draft with a [verify: …] mark cannot be applied until you confirm or remove the claim."
+msgstr "Her taslak, siz uygulayana kadar burada bekler; o zamana kadar mağazadaki ürün açıklaması değişmez. Gerekirse metni düzenleyin. [doğrulayın: …] işareti taşıyan bir taslak, ifadeyi onaylamadan veya kaldırmadan uygulanamaz."
+
+msgid "No drafts are waiting. Select products in Products and choose Generate descriptions (AI Central Tools) in Bulk actions."
+msgstr "Bekleyen taslak yok. Ürünler bölümünde ürünleri seçin ve Toplu işlemler'den Açıklamaları oluştur (AI Central Tools) seçeneğini seçin."
+
+msgid "Apply all drafts without a [verify] mark"
+msgstr "[doğrulayın] işareti olmayan tüm taslakları uygula"
+
+msgid "Product"
+msgstr "Ürün"
+
+msgid "Draft description"
+msgstr "Taslak açıklama"
+
+msgid "Needs your check: confirm or remove the [verify: …] claims in the text."
+msgstr "Kontrolünüzü bekliyor: metindeki [doğrulayın: …] ifadelerini onaylayın veya kaldırın."
+
+msgid "Preview"
+msgstr "Önizleme"
+
+msgid "Apply"
+msgstr "Uygula"
+
+msgid "Discard"
+msgstr "Vazgeç"
+
+msgid "Not written"
+msgstr "Yazılmadı"
+
+msgid "You cannot edit products."
+msgstr "Ürünleri düzenleyemezsiniz."
+
+msgid "Neither Yoast SEO nor Rank Math is active, so no meta description is written and no credit is spent on it."
+msgstr "Ne Yoast SEO ne de Rank Math etkin; bu yüzden meta açıklama yazılmaz ve bunun için kredi harcanmaz."
+
+msgid "Create an API key in your AI Central Tools account at %s and paste it here. The key works with the Pro plan (credits per run) or, when description packs are on sale, with a description pack (one description per product, meta description included). A failed run costs nothing."
+msgstr "%s adresinden AI Central Tools hesabınızda bir API anahtarı oluşturun ve buraya yapıştırın. Anahtar Pro planla (çalıştırma başına kredi) veya açıklama paketleri satıştayken bir açıklama paketiyle (ürün başına bir açıklama, meta açıklama dahil) çalışır. Başarısız bir çalıştırma ücretsizdir."
+
+msgid "Also write a meta description. It is saved to Yoast SEO or Rank Math when you update the product. With a description pack it is part of the same description; on the Pro plan it is one more run."
+msgstr "Bir meta açıklama da yaz. Ürünü güncellediğinizde Yoast SEO veya Rank Math'e kaydedilir. Açıklama paketinde aynı açıklamanın parçasıdır; Pro planda bir çalıştırma daha demektir."
+
+msgid "Plan: %s"
+msgstr "Plan: %s"
+
+msgid "Descriptions left in your packs: %d"
+msgstr "Paketlerinizde kalan açıklama: %d"
+
+msgid "Check my account"
+msgstr "Hesabımı kontrol et"
+
+msgid "This account has no descriptions left. Buy a description pack (or the Pro plan) at aicentraltools.com."
+msgstr "Bu hesapta açıklama kalmadı. aicentraltools.com adresinden bir açıklama paketi (veya Pro planı) satın alın."
+
+msgid "Friendly"
+msgstr "Samimi"
+
+msgid "Professional"
+msgstr "Profesyonel"
+
+msgid "Premium"
+msgstr "Premium"
+
+msgid "Playful"
+msgstr "Eğlenceli"
+
+msgid "Technical"
+msgstr "Teknik"
+
+msgid "Plain and short"
+msgstr "Sade ve kısa"
+
+msgid "Tone"
+msgstr "Ton"
+
+msgid "No preference"
+msgstr "Tercih yok"
+
+msgid "Brand voice"
+msgstr "Marka sesi"
+
+msgid "How your shop talks, in a sentence or two, for example: \"A family bakery. Warm, plain words, no superlatives, address the customer informally.\" It is saved once and used for every description. It changes the wording, never the facts."
+msgstr "Mağazanızın nasıl konuştuğunu bir iki cümleyle yazın, örneğin: \"Bir aile fırını. Sıcak, sade kelimeler, abartı yok, müşteriye sen diye hitap ederiz.\" Bir kez kaydedilir ve her açıklamada kullanılır. İfadeyi değiştirir, gerçekleri asla."
+
+msgid "Bulk results"
+msgstr "Toplu sonuçlar"
+
+msgid "Apply automatically: put descriptions and translations from bulk runs live without the review step. A text with a [verify: …] mark still waits for you, and every replaced text is kept for Undo."
+msgstr "Otomatik uygula: toplu çalıştırmalardaki açıklamaları ve çevirileri inceleme adımı olmadan yayına al. [verify: …] işaretli bir metin yine sizi bekler ve değiştirilen her metin Geri al için saklanır."
+
+msgid "Translations"
+msgstr "Çeviriler"
+
+msgid "%s is active: product descriptions can be translated into your shop's other languages from the product screen or with a bulk action. Each language is one API call (credits on the Pro plan)."
+msgstr "%s etkin: ürün açıklamaları ürün ekranından veya toplu işlemle mağazanızın diğer dillerine çevrilebilir. Her dil bir API çağrısıdır (Pro planda kredi)."
+
+msgid "Uses the product name, categories, attributes and short description. You see the new text next to the current one first; Apply puts it into the editor, and nothing is saved until you click Update."
+msgstr "Ürün adını, kategorileri, nitelikleri ve kısa açıklamayı kullanır. Yeni metni önce mevcut olanın yanında görürsünüz; Uygula onu düzenleyiciye koyar ve Güncelle'ye tıklayana kadar hiçbir şey kaydedilmez."
+
+msgid "Preview: now and after Apply"
+msgstr "Önizleme: şimdi ve uyguladıktan sonra"
+
+msgid "Now"
+msgstr "Şimdi"
+
+msgid "After Apply"
+msgstr "Uyguladıktan sonra"
+
+msgid "Earlier descriptions (Undo)"
+msgstr "Önceki açıklamalar (Geri al)"
+
+msgid "(empty)"
+msgstr "(boş)"
+
+msgid "Restore"
+msgstr "Geri yükle"
+
+msgid "Translate from the original product (the one in your default language in %s)."
+msgstr "Orijinal üründen çevirin (%s içinde varsayılan dilinizdeki ürün)."
+
+msgid "Languages"
+msgstr "Diller"
+
+msgid "not available"
+msgstr "kullanılamıyor"
+
+msgid "translation exists: the new text waits as a draft"
+msgstr "çeviri var: yeni metin taslak olarak bekler"
+
+msgid "no translation yet: a draft product is created"
+msgstr "henüz çeviri yok: taslak bir ürün oluşturulur"
+
+msgid "no translation yet: create it in your translation plugin first"
+msgstr "henüz çeviri yok: önce çeviri eklentinizde oluşturun"
+
+msgid "Translate the description to these languages"
+msgstr "Açıklamayı bu dillere çevir"
+
+msgid "Translates the saved description, name and short description: click Update first. One API call per language, in the background; results appear under WooCommerce → AI description drafts."
+msgstr "Kaydedilmiş açıklamayı, adı ve kısa açıklamayı çevirir: önce Güncelle'ye tıklayın. Dil başına bir API çağrısı, arka planda; sonuçlar WooCommerce → Yapay zekâ açıklama taslakları altında görünür."
+
+msgid "Applied in the editor. Click Update to save; the current text is kept for Undo."
+msgstr "Düzenleyicide uygulandı. Kaydetmek için Güncelle'ye tıklayın; mevcut metin Geri al için saklanır."
+
+msgid "Undo"
+msgstr "Geri al"
+
+msgid "The earlier text is back in the editor."
+msgstr "Önceki metin düzenleyiciye geri geldi."
+
+msgid "Discarded. Nothing changed."
+msgstr "Vazgeçildi. Hiçbir şey değişmedi."
+
+msgid "Put this earlier description back now? The current one is kept, so you can undo this too."
+msgstr "Bu önceki açıklama şimdi geri yüklensin mi? Mevcut olan saklanır, yani bunu da geri alabilirsiniz."
+
+msgid "Restored and saved."
+msgstr "Geri yüklendi ve kaydedildi."
+
+msgid "Queued. The translations are written in the background; see WooCommerce → AI description drafts."
+msgstr "Kuyruğa alındı. Çeviriler arka planda yazılır; bkz. WooCommerce → Yapay zekâ açıklama taslakları."
+
+msgid "Pick at least one language."
+msgstr "En az bir dil seçin."
+
+msgid "Only the original product (in the default language) is translated."
+msgstr "Yalnızca orijinal ürün (varsayılan dilde) çevrilir."
+
+msgid "This product type gets no automatic translation draft. Create the translation in your translation plugin first, then translate again."
+msgstr "Bu ürün türü için otomatik çeviri taslağı oluşturulmaz. Önce çeviriyi çeviri eklentinizde oluşturun, sonra yeniden çevirin."
+
+msgid "The product has no saved description to translate."
+msgstr "Üründe çevrilecek kayıtlı bir açıklama yok."
+
+msgid "AI Central Tools does not write this language."
+msgstr "AI Central Tools bu dilde yazmıyor."
+
+msgid "WPML or Polylang is not active (or products are not set as translatable)."
+msgstr "Ne WPML ne de Polylang etkin (ya da ürünler çevrilebilir olarak ayarlanmamış)."
+
+msgid "The translated product could not be created."
+msgstr "Çevrilen ürün oluşturulamadı."
+
+msgid "The text came back empty or in another language. Nothing was charged; try again."
+msgstr "Metin boş ya da başka bir dilde döndü. Hiçbir ücret alınmadı; yeniden deneyin."
+
+msgid "That earlier description is no longer there. Reload the page."
+msgstr "Bu önceki açıklama artık yok. Sayfayı yeniden yükleyin."
+
+msgid "Translate descriptions to the other languages (AI Central Tools)"
+msgstr "Açıklamaları diğer dillere çevir (AI Central Tools)"
+
+msgid "Generate description (AI)"
+msgstr "Açıklama oluştur (Yapay zekâ)"
+
+msgid "Current run"
+msgstr "Geçerli çalıştırma"
+
+msgid "Done %1$d of %2$d. Drafts: %3$d. Applied: %4$d. New translations: %5$d. Unchanged, skipped: %6$d. Not written: %7$d."
+msgstr "%2$d işlemden %1$d tamamlandı. Taslaklar: %3$d. Uygulanan: %4$d. Yeni çeviriler: %5$d. Değişmedi, atlandı: %6$d. Yazılmadı: %7$d."
+
+msgid "Applied in this run"
+msgstr "Bu çalıştırmada uygulananlar"
+
+msgid "The earlier description is back."
+msgstr "Önceki açıklama geri geldi."
+
+msgid "Apply automatically is on: drafts without a [verify: …] mark are applied as soon as they are written, and the earlier text is kept for Undo. Drafts with a mark wait here."
+msgstr "Otomatik uygulama açık: [verify: …] işareti olmayan taslaklar yazılır yazılmaz uygulanır ve önceki metin Geri al için saklanır. İşaretli taslaklar burada bekler."
+
+msgid "Translation of %s"
+msgstr "%s çevirisi"
+
+msgid "before a bulk draft was applied"
+msgstr "toplu taslak uygulanmadan önce"
+
+msgid "before a translation was applied"
+msgstr "çeviri uygulanmadan önce"
+
+msgid "before a restore"
+msgstr "geri yüklemeden önce"
+
+msgid "before a generated text was saved"
+msgstr "oluşturulan metin kaydedilmeden önce"
+
+msgid "Quality score: %1$s/100"
+msgstr "Kalite puanı: %1$s/100"
+
+msgid "Nothing to improve."
+msgstr "İyileştirilecek bir şey yok."
+
+msgid "Too short (%1$s characters). Aim for at least %2$s."
+msgstr "Çok kısa (%1$s karakter). En az %2$s hedefleyin."
+
+msgid "Too long (%1$s characters). Shops cut descriptions after %2$s."
+msgstr "Çok uzun (%1$s karakter). Mağazalar %2$s karakterden sonrasını keser."
+
+msgid "The product name is missing from the text."
+msgstr "Metinde ürün adı yok."
+
+msgid "Facts from your input are not used: %1$s."
+msgstr "Girdinizdeki kullanılmayan bilgiler: %1$s."
+
+msgid "Remove the placeholder \"%1$s\"."
+msgstr "\"%1$s\" yer tutucusunu kaldırın."
+
+msgid "Remove leftover formatting marks (#, **, `)."
+msgstr "Kalan biçimlendirme işaretlerini kaldırın (#, **, `)."
+
+msgid "The meta description has %1$s characters. Aim for %2$s–%3$s."
+msgstr "Meta açıklama %1$s karakter. %2$s–%3$s hedefleyin."
+
+msgid "Check this claim, your input does not support it: \"%1$s\"."
+msgstr "Bu iddiayı kontrol edin, girdiniz bunu desteklemiyor: \"%1$s\"."
+
+msgid "Split the text into paragraphs or bullet points."
+msgstr "Metni paragraflara veya maddelere bölün."

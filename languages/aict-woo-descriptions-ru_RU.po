@@ -1,0 +1,374 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aict-woo-descriptions 2.0.1\n"
+"Language: ru_RU\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+msgid "AI Central Tools"
+msgstr "AI Central Tools"
+
+msgid "Settings"
+msgstr "Настройки"
+
+msgid "That does not look like an AI Central Tools API key (it starts with aict_)."
+msgstr "Это не похоже на API-ключ AI Central Tools (он начинается с aict_)."
+
+msgid "AI Central Tools – Product Descriptions"
+msgstr "AI Central Tools – описания товаров"
+
+msgid "API key"
+msgstr "API-ключ"
+
+msgid "Leave empty to keep the saved key. Enter - to remove it."
+msgstr "Оставьте пустым, чтобы сохранить текущий ключ. Введите -, чтобы удалить его."
+
+msgid "Language"
+msgstr "Язык"
+
+msgid "Same as the site"
+msgstr "Как у сайта"
+
+msgid "Meta description"
+msgstr "Метаописание"
+
+msgid "Add your API key in <a href=\"%s\">WooCommerce → AI Central Tools</a> first."
+msgstr "Сначала добавьте API-ключ в разделе <a href=\"%s\">WooCommerce → AI Central Tools</a>."
+
+msgid "A bulk draft for this product is waiting for review."
+msgstr "Для этого товара черновик из массовой генерации ожидает проверки."
+
+msgid "Generate description (AI Central Tools)"
+msgstr "Создать описание (AI Central Tools)"
+
+msgid "Uses the product name, categories, attributes and short description. The result replaces the description in the editor; nothing is saved until you click Update."
+msgstr "Использует название товара, категории, атрибуты и краткое описание. Результат заменяет описание в редакторе; ничего не сохраняется, пока вы не нажмёте «Обновить»."
+
+msgid "Writing… this takes 5–20 seconds."
+msgstr "Пишем… это займёт 5–20 секунд."
+
+msgid "Done. Check the text, then click Update to save."
+msgstr "Готово. Проверьте текст и нажмите «Обновить», чтобы сохранить его."
+
+msgid "Credits left: %d"
+msgstr "Осталось кредитов: %d"
+
+msgid "Replace the current description?"
+msgstr "Заменить текущее описание?"
+
+msgid "Could not generate the description."
+msgstr "Не удалось создать описание."
+
+msgid "The API key is missing, wrong or revoked. Check it in WooCommerce → AI Central Tools."
+msgstr "API-ключ отсутствует, неверен или отозван. Проверьте его в разделе WooCommerce → AI Central Tools."
+
+msgid "The API needs a Pro plan or higher on aicentraltools.com."
+msgstr "Для API нужен тариф Pro или выше на aicentraltools.com."
+
+msgid "Not enough credits in your AI Central Tools account. Buy a credit pack at aicentraltools.com/pricing/."
+msgstr "Недостаточно кредитов в аккаунте AI Central Tools. Пакет кредитов можно купить на aicentraltools.com/pricing/."
+
+msgid "Too many requests. Wait a minute and try again."
+msgstr "Слишком много запросов. Подождите минуту и попробуйте снова."
+
+msgid "Could not reach aicentraltools.com. Try again."
+msgstr "Не удалось подключиться к aicentraltools.com. Попробуйте снова."
+
+msgid "The AI Central Tools API is not available right now."
+msgstr "API AI Central Tools сейчас недоступен."
+
+msgid "You cannot edit this product."
+msgstr "Вы не можете редактировать этот товар."
+
+msgid "Give the product a name first."
+msgstr "Сначала укажите название товара."
+
+msgid "Generate descriptions (AI Central Tools)"
+msgstr "Создать описания (AI Central Tools)"
+
+msgid "Regenerate descriptions, also unchanged products (AI Central Tools)"
+msgstr "Создать описания заново, в том числе для неизменённых товаров (AI Central Tools)"
+
+msgid "AI description drafts"
+msgstr "Черновики описаний от ИИ"
+
+msgid "Products queued for descriptions: %d. They are written in the background, a few at a time, and wait as drafts for your review."
+msgstr "Товаров в очереди: %d. Описания пишутся в фоновом режиме, по несколько за раз, и ждут вашей проверки как черновики."
+
+msgid "Still in the queue: %d."
+msgstr "Ещё в очереди: %d."
+
+msgid "Drafts ready for review: %d."
+msgstr "Черновиков готово к проверке: %d."
+
+msgid "Drafts that need your check: %d."
+msgstr "Черновиков требуют вашей проверки: %d."
+
+msgid "The queue stopped:"
+msgstr "Очередь остановлена:"
+
+msgid "Review drafts"
+msgstr "Проверить черновики"
+
+msgid "Applied: %1$d. Kept for your check: %2$d."
+msgstr "Применено: %1$d. Оставлено на проверку: %2$d."
+
+msgid "Each draft waits here until you apply it; the live product description does not change before that. Edit the text if needed. A draft with a [verify: …] mark cannot be applied until you confirm or remove the claim."
+msgstr "Каждый черновик ждёт здесь, пока вы его не примените; до этого описание товара в магазине не меняется. При необходимости отредактируйте текст. Черновик с пометкой [проверьте: …] нельзя применить, пока вы не подтвердите или не удалите это утверждение."
+
+msgid "No drafts are waiting. Select products in Products and choose Generate descriptions (AI Central Tools) in Bulk actions."
+msgstr "Нет ожидающих черновиков. Выберите товары в разделе «Товары» и в списке «Действия» выберите «Создать описания (AI Central Tools)»."
+
+msgid "Apply all drafts without a [verify] mark"
+msgstr "Применить все черновики без пометки [проверьте]"
+
+msgid "Product"
+msgstr "Товар"
+
+msgid "Draft description"
+msgstr "Черновик описания"
+
+msgid "Needs your check: confirm or remove the [verify: …] claims in the text."
+msgstr "Требует вашей проверки: подтвердите или удалите утверждения с пометкой [проверьте: …] в тексте."
+
+msgid "Preview"
+msgstr "Просмотр"
+
+msgid "Apply"
+msgstr "Применить"
+
+msgid "Discard"
+msgstr "Отклонить"
+
+msgid "Not written"
+msgstr "Не написано"
+
+msgid "You cannot edit products."
+msgstr "Вы не можете редактировать товары."
+
+msgid "Neither Yoast SEO nor Rank Math is active, so no meta description is written and no credit is spent on it."
+msgstr "Ни Yoast SEO, ни Rank Math не активны, поэтому метаописание не пишется и кредиты на него не тратятся."
+
+msgid "Create an API key in your AI Central Tools account at %s and paste it here. The key works with the Pro plan (credits per run) or, when description packs are on sale, with a description pack (one description per product, meta description included). A failed run costs nothing."
+msgstr "Создайте API-ключ в своём аккаунте AI Central Tools на %s и вставьте его сюда. Ключ работает с тарифом Pro (кредиты за каждый запуск) или, когда пакеты описаний есть в продаже, с пакетом описаний (одно описание на товар, метаописание включено). Неудачный запуск ничего не стоит."
+
+msgid "Also write a meta description. It is saved to Yoast SEO or Rank Math when you update the product. With a description pack it is part of the same description; on the Pro plan it is one more run."
+msgstr "Также написать метаописание. Оно сохраняется в Yoast SEO или Rank Math при обновлении товара. С пакетом описаний оно входит в то же описание; на тарифе Pro это ещё один запуск."
+
+msgid "Plan: %s"
+msgstr "Тариф: %s"
+
+msgid "Descriptions left in your packs: %d"
+msgstr "Осталось описаний в пакетах: %d"
+
+msgid "Check my account"
+msgstr "Проверить мой аккаунт"
+
+msgid "This account has no descriptions left. Buy a description pack (or the Pro plan) at aicentraltools.com."
+msgstr "В этом аккаунте больше нет описаний. Купите пакет описаний (или тариф Pro) на aicentraltools.com."
+
+msgid "Friendly"
+msgstr "Дружелюбный"
+
+msgid "Professional"
+msgstr "Профессиональный"
+
+msgid "Premium"
+msgstr "Премиальный"
+
+msgid "Playful"
+msgstr "Игривый"
+
+msgid "Technical"
+msgstr "Технический"
+
+msgid "Plain and short"
+msgstr "Простой и краткий"
+
+msgid "Tone"
+msgstr "Тон"
+
+msgid "No preference"
+msgstr "Без предпочтений"
+
+msgid "Brand voice"
+msgstr "Голос бренда"
+
+msgid "How your shop talks, in a sentence or two, for example: \"A family bakery. Warm, plain words, no superlatives, address the customer informally.\" It is saved once and used for every description. It changes the wording, never the facts."
+msgstr "Как говорит ваш магазин, в одном-двух предложениях, например: «Семейная пекарня. Тёплые, простые слова, без превосходных степеней, обращаемся к покупателю на ты». Сохраняется один раз и используется для каждого описания. Меняет формулировки, но никогда не факты."
+
+msgid "Bulk results"
+msgstr "Результаты массовой обработки"
+
+msgid "Apply automatically: put descriptions and translations from bulk runs live without the review step. A text with a [verify: …] mark still waits for you, and every replaced text is kept for Undo."
+msgstr "Применять автоматически: публиковать описания и переводы из массовых запусков без шага проверки. Текст с пометкой [verify: …] всё равно ждёт вас, а каждый заменённый текст сохраняется для отмены."
+
+msgid "Translations"
+msgstr "Переводы"
+
+msgid "%s is active: product descriptions can be translated into your shop's other languages from the product screen or with a bulk action. Each language is one API call (credits on the Pro plan)."
+msgstr "%s активен: описания товаров можно перевести на другие языки магазина со страницы товара или массовым действием. Каждый язык — один вызов API (кредиты на тарифе Pro)."
+
+msgid "Uses the product name, categories, attributes and short description. You see the new text next to the current one first; Apply puts it into the editor, and nothing is saved until you click Update."
+msgstr "Использует название товара, категории, атрибуты и краткое описание. Сначала вы видите новый текст рядом с текущим; «Применить» вставляет его в редактор, и ничего не сохраняется, пока вы не нажмёте «Обновить»."
+
+msgid "Preview: now and after Apply"
+msgstr "Предпросмотр: сейчас и после применения"
+
+msgid "Now"
+msgstr "Сейчас"
+
+msgid "After Apply"
+msgstr "После применения"
+
+msgid "Earlier descriptions (Undo)"
+msgstr "Прежние описания (Отменить)"
+
+msgid "(empty)"
+msgstr "(пусто)"
+
+msgid "Restore"
+msgstr "Восстановить"
+
+msgid "Translate from the original product (the one in your default language in %s)."
+msgstr "Переводите с исходного товара (того, что на языке по умолчанию в %s)."
+
+msgid "Languages"
+msgstr "Языки"
+
+msgid "not available"
+msgstr "недоступно"
+
+msgid "translation exists: the new text waits as a draft"
+msgstr "перевод существует: новый текст ждёт как черновик"
+
+msgid "no translation yet: a draft product is created"
+msgstr "перевода ещё нет: будет создан товар-черновик"
+
+msgid "no translation yet: create it in your translation plugin first"
+msgstr "перевода ещё нет: сначала создайте его в плагине перевода"
+
+msgid "Translate the description to these languages"
+msgstr "Перевести описание на эти языки"
+
+msgid "Translates the saved description, name and short description: click Update first. One API call per language, in the background; results appear under WooCommerce → AI description drafts."
+msgstr "Переводит сохранённое описание, название и краткое описание: сначала нажмите «Обновить». Один вызов API на язык, в фоне; результаты появятся в WooCommerce → Черновики описаний от ИИ."
+
+msgid "Applied in the editor. Click Update to save; the current text is kept for Undo."
+msgstr "Применено в редакторе. Нажмите «Обновить», чтобы сохранить; текущий текст сохранён для отмены."
+
+msgid "Undo"
+msgstr "Отменить"
+
+msgid "The earlier text is back in the editor."
+msgstr "Прежний текст снова в редакторе."
+
+msgid "Discarded. Nothing changed."
+msgstr "Отброшено. Ничего не изменилось."
+
+msgid "Put this earlier description back now? The current one is kept, so you can undo this too."
+msgstr "Вернуть это прежнее описание сейчас? Текущее сохранится, так что это тоже можно будет отменить."
+
+msgid "Restored and saved."
+msgstr "Восстановлено и сохранено."
+
+msgid "Queued. The translations are written in the background; see WooCommerce → AI description drafts."
+msgstr "В очереди. Переводы пишутся в фоне; см. WooCommerce → Черновики описаний от ИИ."
+
+msgid "Pick at least one language."
+msgstr "Выберите хотя бы один язык."
+
+msgid "Only the original product (in the default language) is translated."
+msgstr "Переводится только исходный товар (на языке по умолчанию)."
+
+msgid "This product type gets no automatic translation draft. Create the translation in your translation plugin first, then translate again."
+msgstr "Для этого типа товара черновик перевода не создаётся автоматически. Сначала создайте перевод в плагине перевода, затем переведите снова."
+
+msgid "The product has no saved description to translate."
+msgstr "У товара нет сохранённого описания для перевода."
+
+msgid "AI Central Tools does not write this language."
+msgstr "AI Central Tools не пишет на этом языке."
+
+msgid "WPML or Polylang is not active (or products are not set as translatable)."
+msgstr "Ни WPML, ни Polylang не активен (или товары не настроены как переводимые)."
+
+msgid "The translated product could not be created."
+msgstr "Не удалось создать переведённый товар."
+
+msgid "The text came back empty or in another language. Nothing was charged; try again."
+msgstr "Текст вернулся пустым или на другом языке. Ничего не списано; попробуйте ещё раз."
+
+msgid "That earlier description is no longer there. Reload the page."
+msgstr "Этого прежнего описания больше нет. Перезагрузите страницу."
+
+msgid "Translate descriptions to the other languages (AI Central Tools)"
+msgstr "Перевести описания на другие языки (AI Central Tools)"
+
+msgid "Generate description (AI)"
+msgstr "Создать описание (ИИ)"
+
+msgid "Current run"
+msgstr "Текущий запуск"
+
+msgid "Done %1$d of %2$d. Drafts: %3$d. Applied: %4$d. New translations: %5$d. Unchanged, skipped: %6$d. Not written: %7$d."
+msgstr "Готово %1$d из %2$d. Черновики: %3$d. Применено: %4$d. Новые переводы: %5$d. Без изменений, пропущено: %6$d. Не написано: %7$d."
+
+msgid "Applied in this run"
+msgstr "Применено в этом запуске"
+
+msgid "The earlier description is back."
+msgstr "Прежнее описание вернулось."
+
+msgid "Apply automatically is on: drafts without a [verify: …] mark are applied as soon as they are written, and the earlier text is kept for Undo. Drafts with a mark wait here."
+msgstr "Автоматическое применение включено: черновики без пометки [verify: …] применяются сразу после написания, а прежний текст сохраняется для отмены. Черновики с пометкой ждут здесь."
+
+msgid "Translation of %s"
+msgstr "Перевод товара %s"
+
+msgid "before a bulk draft was applied"
+msgstr "до применения массового черновика"
+
+msgid "before a translation was applied"
+msgstr "до применения перевода"
+
+msgid "before a restore"
+msgstr "до восстановления"
+
+msgid "before a generated text was saved"
+msgstr "до сохранения созданного текста"
+
+msgid "Quality score: %1$s/100"
+msgstr "Оценка качества: %1$s/100"
+
+msgid "Nothing to improve."
+msgstr "Улучшать нечего."
+
+msgid "Too short (%1$s characters). Aim for at least %2$s."
+msgstr "Слишком коротко (%1$s символов). Стремитесь хотя бы к %2$s."
+
+msgid "Too long (%1$s characters). Shops cut descriptions after %2$s."
+msgstr "Слишком длинно (%1$s символов). Магазины обрезают описание после %2$s."
+
+msgid "The product name is missing from the text."
+msgstr "В тексте нет названия товара."
+
+msgid "Facts from your input are not used: %1$s."
+msgstr "Не использованы данные из вашего ввода: %1$s."
+
+msgid "Remove the placeholder \"%1$s\"."
+msgstr "Удалите заполнитель «%1$s»."
+
+msgid "Remove leftover formatting marks (#, **, `)."
+msgstr "Удалите оставшиеся знаки форматирования (#, **, `)."
+
+msgid "The meta description has %1$s characters. Aim for %2$s–%3$s."
+msgstr "В мета-описании %1$s символов. Стремитесь к %2$s–%3$s."
+
+msgid "Check this claim, your input does not support it: \"%1$s\"."
+msgstr "Проверьте это утверждение, ваш ввод его не подтверждает: «%1$s»."
+
+msgid "Split the text into paragraphs or bullet points."
+msgstr "Разбейте текст на абзацы или пункты списка."

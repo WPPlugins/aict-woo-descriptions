@@ -1,0 +1,374 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aict-woo-descriptions 2.0.1\n"
+"Language: ja\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "AI Central Tools"
+msgstr "AI Central Tools"
+
+msgid "Settings"
+msgstr "設定"
+
+msgid "That does not look like an AI Central Tools API key (it starts with aict_)."
+msgstr "AI Central Tools の API キーではないようです（キーは aict_ で始まります）。"
+
+msgid "AI Central Tools – Product Descriptions"
+msgstr "AI Central Tools – 商品説明"
+
+msgid "API key"
+msgstr "API キー"
+
+msgid "Leave empty to keep the saved key. Enter - to remove it."
+msgstr "保存済みのキーを使い続ける場合は空欄のままにしてください。削除するには - を入力します。"
+
+msgid "Language"
+msgstr "言語"
+
+msgid "Same as the site"
+msgstr "サイトと同じ"
+
+msgid "Meta description"
+msgstr "メタディスクリプション"
+
+msgid "Add your API key in <a href=\"%s\">WooCommerce → AI Central Tools</a> first."
+msgstr "先に <a href=\"%s\">WooCommerce → AI Central Tools</a> で API キーを追加してください。"
+
+msgid "A bulk draft for this product is waiting for review."
+msgstr "この商品には、一括生成された下書きが確認待ちになっています。"
+
+msgid "Generate description (AI Central Tools)"
+msgstr "説明文を生成（AI Central Tools）"
+
+msgid "Uses the product name, categories, attributes and short description. The result replaces the description in the editor; nothing is saved until you click Update."
+msgstr "商品名、カテゴリー、属性、商品の簡単な説明を使用します。結果はエディター内の説明文と置き換わります。「更新」をクリックするまで何も保存されません。"
+
+msgid "Writing… this takes 5–20 seconds."
+msgstr "作成中… 5〜20 秒ほどかかります。"
+
+msgid "Done. Check the text, then click Update to save."
+msgstr "完了しました。文章を確認してから「更新」をクリックして保存してください。"
+
+msgid "Credits left: %d"
+msgstr "残りクレジット: %d"
+
+msgid "Replace the current description?"
+msgstr "現在の説明文を置き換えますか？"
+
+msgid "Could not generate the description."
+msgstr "説明文を生成できませんでした。"
+
+msgid "The API key is missing, wrong or revoked. Check it in WooCommerce → AI Central Tools."
+msgstr "API キーが未入力か、誤っているか、無効化されています。WooCommerce → AI Central Tools で確認してください。"
+
+msgid "The API needs a Pro plan or higher on aicentraltools.com."
+msgstr "API を利用するには aicentraltools.com の Pro プラン以上が必要です。"
+
+msgid "Not enough credits in your AI Central Tools account. Buy a credit pack at aicentraltools.com/pricing/."
+msgstr "AI Central Tools アカウントのクレジットが不足しています。aicentraltools.com/pricing/ でクレジットパックをご購入ください。"
+
+msgid "Too many requests. Wait a minute and try again."
+msgstr "リクエストが多すぎます。1 分ほど待ってから再度お試しください。"
+
+msgid "Could not reach aicentraltools.com. Try again."
+msgstr "aicentraltools.com に接続できませんでした。再度お試しください。"
+
+msgid "The AI Central Tools API is not available right now."
+msgstr "AI Central Tools の API は現在利用できません。"
+
+msgid "You cannot edit this product."
+msgstr "この商品を編集する権限がありません。"
+
+msgid "Give the product a name first."
+msgstr "先に商品名を入力してください。"
+
+msgid "Generate descriptions (AI Central Tools)"
+msgstr "説明文を生成（AI Central Tools）"
+
+msgid "Regenerate descriptions, also unchanged products (AI Central Tools)"
+msgstr "説明文を再生成（変更のない商品も含む・AI Central Tools）"
+
+msgid "AI description drafts"
+msgstr "AI 説明文の下書き"
+
+msgid "Products queued for descriptions: %d. They are written in the background, a few at a time, and wait as drafts for your review."
+msgstr "説明文の生成待ちの商品: %d 件。説明文はバックグラウンドで数件ずつ作成され、下書きとして確認を待ちます。"
+
+msgid "Still in the queue: %d."
+msgstr "キューに残っている商品: %d 件。"
+
+msgid "Drafts ready for review: %d."
+msgstr "確認できる下書き: %d 件。"
+
+msgid "Drafts that need your check: %d."
+msgstr "確認が必要な下書き: %d 件。"
+
+msgid "The queue stopped:"
+msgstr "キューが停止しました:"
+
+msgid "Review drafts"
+msgstr "下書きを確認"
+
+msgid "Applied: %1$d. Kept for your check: %2$d."
+msgstr "適用済み: %1$d 件。確認のため保留: %2$d 件。"
+
+msgid "Each draft waits here until you apply it; the live product description does not change before that. Edit the text if needed. A draft with a [verify: …] mark cannot be applied until you confirm or remove the claim."
+msgstr "各下書きは、適用するまでここで待機します。それまでストアの商品説明は変わりません。必要に応じて文章を編集してください。[verify: …] の印が付いた下書きは、その記述を確認するか削除するまで適用できません。"
+
+msgid "No drafts are waiting. Select products in Products and choose Generate descriptions (AI Central Tools) in Bulk actions."
+msgstr "確認待ちの下書きはありません。「商品」で商品を選び、一括操作から「説明文を生成（AI Central Tools）」を選んでください。"
+
+msgid "Apply all drafts without a [verify] mark"
+msgstr "[verify] の印がない下書きをすべて適用"
+
+msgid "Product"
+msgstr "商品"
+
+msgid "Draft description"
+msgstr "説明文の下書き"
+
+msgid "Needs your check: confirm or remove the [verify: …] claims in the text."
+msgstr "確認が必要です: 本文中の [verify: …] の記述を確認するか削除してください。"
+
+msgid "Preview"
+msgstr "プレビュー"
+
+msgid "Apply"
+msgstr "適用"
+
+msgid "Discard"
+msgstr "破棄"
+
+msgid "Not written"
+msgstr "未作成"
+
+msgid "You cannot edit products."
+msgstr "商品を編集する権限がありません。"
+
+msgid "Neither Yoast SEO nor Rank Math is active, so no meta description is written and no credit is spent on it."
+msgstr "Yoast SEO も Rank Math も有効ではないため、メタディスクリプションは作成されず、クレジットも消費されません。"
+
+msgid "Create an API key in your AI Central Tools account at %s and paste it here. The key works with the Pro plan (credits per run) or, when description packs are on sale, with a description pack (one description per product, meta description included). A failed run costs nothing."
+msgstr "%s で AI Central Tools アカウントの API キーを作成し、ここに貼り付けてください。キーは Pro プラン（生成ごとにクレジット）で使えます。説明文パックの販売中は、説明文パック（商品ごとに説明文 1 件、メタディスクリプション込み）でも使えます。失敗した生成は無料です。"
+
+msgid "Also write a meta description. It is saved to Yoast SEO or Rank Math when you update the product. With a description pack it is part of the same description; on the Pro plan it is one more run."
+msgstr "メタディスクリプションも作成する。商品を更新すると Yoast SEO または Rank Math に保存されます。説明文パックでは同じ説明文 1 件に含まれ、Pro プランでは生成 1 回分を追加で使用します。"
+
+msgid "Plan: %s"
+msgstr "プラン: %s"
+
+msgid "Descriptions left in your packs: %d"
+msgstr "パックの残り説明文: %d"
+
+msgid "Check my account"
+msgstr "アカウントを確認"
+
+msgid "This account has no descriptions left. Buy a description pack (or the Pro plan) at aicentraltools.com."
+msgstr "このアカウントには説明文が残っていません。aicentraltools.com で説明文パック（または Pro プラン）を購入してください。"
+
+msgid "Friendly"
+msgstr "フレンドリー"
+
+msgid "Professional"
+msgstr "プロフェッショナル"
+
+msgid "Premium"
+msgstr "プレミアム"
+
+msgid "Playful"
+msgstr "遊び心のある"
+
+msgid "Technical"
+msgstr "技術的"
+
+msgid "Plain and short"
+msgstr "シンプルで短く"
+
+msgid "Tone"
+msgstr "トーン"
+
+msgid "No preference"
+msgstr "指定なし"
+
+msgid "Brand voice"
+msgstr "ブランドボイス"
+
+msgid "How your shop talks, in a sentence or two, for example: \"A family bakery. Warm, plain words, no superlatives, address the customer informally.\" It is saved once and used for every description. It changes the wording, never the facts."
+msgstr "ショップの話し方を一、二文で。例：「家族経営のパン屋。温かく素朴な言葉、誇張表現なし、お客様には親しみを込めて。」一度保存すれば、すべての説明文に使われます。変わるのは言い回しだけで、事実は変わりません。"
+
+msgid "Bulk results"
+msgstr "一括処理の結果"
+
+msgid "Apply automatically: put descriptions and translations from bulk runs live without the review step. A text with a [verify: …] mark still waits for you, and every replaced text is kept for Undo."
+msgstr "自動で適用：一括処理で作成された説明文と翻訳を確認なしで公開します。[verify: …] マーク付きのテキストは引き続きあなたの確認を待ち、置き換えられたテキストはすべて「元に戻す」用に保存されます。"
+
+msgid "Translations"
+msgstr "翻訳"
+
+msgid "%s is active: product descriptions can be translated into your shop's other languages from the product screen or with a bulk action. Each language is one API call (credits on the Pro plan)."
+msgstr "%s が有効です：商品の説明文は、商品画面または一括操作でストアの他の言語に翻訳できます。1 言語につき API 呼び出し 1 回です（Pro プランではクレジットを使用）。"
+
+msgid "Uses the product name, categories, attributes and short description. You see the new text next to the current one first; Apply puts it into the editor, and nothing is saved until you click Update."
+msgstr "商品名、カテゴリー、属性、短い説明を使います。まず新しいテキストが現在のテキストと並んで表示されます。「適用」でエディターに入り、「更新」をクリックするまで何も保存されません。"
+
+msgid "Preview: now and after Apply"
+msgstr "プレビュー：現在と適用後"
+
+msgid "Now"
+msgstr "現在"
+
+msgid "After Apply"
+msgstr "適用後"
+
+msgid "Earlier descriptions (Undo)"
+msgstr "以前の説明文（元に戻す）"
+
+msgid "(empty)"
+msgstr "（空）"
+
+msgid "Restore"
+msgstr "復元"
+
+msgid "Translate from the original product (the one in your default language in %s)."
+msgstr "元の商品（%s の既定言語のもの）から翻訳してください。"
+
+msgid "Languages"
+msgstr "言語"
+
+msgid "not available"
+msgstr "利用不可"
+
+msgid "translation exists: the new text waits as a draft"
+msgstr "翻訳あり：新しいテキストは下書きとして待機します"
+
+msgid "no translation yet: a draft product is created"
+msgstr "翻訳なし：下書きの商品が作成されます"
+
+msgid "no translation yet: create it in your translation plugin first"
+msgstr "翻訳なし：先に翻訳プラグインで作成してください"
+
+msgid "Translate the description to these languages"
+msgstr "説明文をこれらの言語に翻訳"
+
+msgid "Translates the saved description, name and short description: click Update first. One API call per language, in the background; results appear under WooCommerce → AI description drafts."
+msgstr "保存済みの説明文、名前、短い説明を翻訳します。先に「更新」をクリックしてください。言語ごとに API 呼び出し 1 回、バックグラウンドで実行され、結果は WooCommerce → AI 説明文の下書き に表示されます。"
+
+msgid "Applied in the editor. Click Update to save; the current text is kept for Undo."
+msgstr "エディターに適用しました。「更新」をクリックして保存してください。現在のテキストは「元に戻す」用に保存されます。"
+
+msgid "Undo"
+msgstr "元に戻す"
+
+msgid "The earlier text is back in the editor."
+msgstr "以前のテキストがエディターに戻りました。"
+
+msgid "Discarded. Nothing changed."
+msgstr "破棄しました。何も変更されていません。"
+
+msgid "Put this earlier description back now? The current one is kept, so you can undo this too."
+msgstr "この以前の説明文を今すぐ戻しますか？現在のものは保存されるので、これも元に戻せます。"
+
+msgid "Restored and saved."
+msgstr "復元して保存しました。"
+
+msgid "Queued. The translations are written in the background; see WooCommerce → AI description drafts."
+msgstr "キューに追加しました。翻訳はバックグラウンドで作成されます。WooCommerce → AI 説明文の下書き をご覧ください。"
+
+msgid "Pick at least one language."
+msgstr "少なくとも 1 つの言語を選んでください。"
+
+msgid "Only the original product (in the default language) is translated."
+msgstr "翻訳されるのは元の商品（既定言語）だけです。"
+
+msgid "This product type gets no automatic translation draft. Create the translation in your translation plugin first, then translate again."
+msgstr "この商品タイプでは翻訳の下書きが自動作成されません。先に翻訳プラグインで翻訳を作成してから、もう一度翻訳してください。"
+
+msgid "The product has no saved description to translate."
+msgstr "この商品には翻訳する保存済みの説明文がありません。"
+
+msgid "AI Central Tools does not write this language."
+msgstr "AI Central Tools はこの言語に対応していません。"
+
+msgid "WPML or Polylang is not active (or products are not set as translatable)."
+msgstr "WPML も Polylang も有効ではありません（または商品が翻訳対象に設定されていません）。"
+
+msgid "The translated product could not be created."
+msgstr "翻訳された商品を作成できませんでした。"
+
+msgid "The text came back empty or in another language. Nothing was charged; try again."
+msgstr "テキストが空、または別の言語で返されました。料金はかかっていません。もう一度お試しください。"
+
+msgid "That earlier description is no longer there. Reload the page."
+msgstr "その以前の説明文はもうありません。ページを再読み込みしてください。"
+
+msgid "Translate descriptions to the other languages (AI Central Tools)"
+msgstr "説明文を他の言語に翻訳（AI Central Tools）"
+
+msgid "Generate description (AI)"
+msgstr "説明文を生成（AI）"
+
+msgid "Current run"
+msgstr "現在の実行"
+
+msgid "Done %1$d of %2$d. Drafts: %3$d. Applied: %4$d. New translations: %5$d. Unchanged, skipped: %6$d. Not written: %7$d."
+msgstr "%2$d 件中 %1$d 件完了。下書き：%3$d。適用済み：%4$d。新しい翻訳：%5$d。変更なしでスキップ：%6$d。未作成：%7$d。"
+
+msgid "Applied in this run"
+msgstr "この実行で適用済み"
+
+msgid "The earlier description is back."
+msgstr "以前の説明文に戻りました。"
+
+msgid "Apply automatically is on: drafts without a [verify: …] mark are applied as soon as they are written, and the earlier text is kept for Undo. Drafts with a mark wait here."
+msgstr "自動適用がオンです：[verify: …] マークのない下書きは作成されるとすぐに適用され、以前のテキストは「元に戻す」用に保存されます。マーク付きの下書きはここで待機します。"
+
+msgid "Translation of %s"
+msgstr "%s の翻訳"
+
+msgid "before a bulk draft was applied"
+msgstr "一括下書きを適用する前"
+
+msgid "before a translation was applied"
+msgstr "翻訳を適用する前"
+
+msgid "before a restore"
+msgstr "復元する前"
+
+msgid "before a generated text was saved"
+msgstr "生成されたテキストを保存する前"
+
+msgid "Quality score: %1$s/100"
+msgstr "品質スコア: %1$s/100"
+
+msgid "Nothing to improve."
+msgstr "改善点はありません。"
+
+msgid "Too short (%1$s characters). Aim for at least %2$s."
+msgstr "短すぎます（%1$s文字）。%2$s文字以上を目指してください。"
+
+msgid "Too long (%1$s characters). Shops cut descriptions after %2$s."
+msgstr "長すぎます（%1$s文字）。ショップでは%2$s文字を超えると切り捨てられます。"
+
+msgid "The product name is missing from the text."
+msgstr "本文に商品名がありません。"
+
+msgid "Facts from your input are not used: %1$s."
+msgstr "入力した情報が使われていません: %1$s。"
+
+msgid "Remove the placeholder \"%1$s\"."
+msgstr "プレースホルダー「%1$s」を削除してください。"
+
+msgid "Remove leftover formatting marks (#, **, `)."
+msgstr "残っている書式記号（#、**、`）を削除してください。"
+
+msgid "The meta description has %1$s characters. Aim for %2$s–%3$s."
+msgstr "メタディスクリプションは%1$s文字です。%2$s〜%3$s文字を目指してください。"
+
+msgid "Check this claim, your input does not support it: \"%1$s\"."
+msgstr "入力内容に根拠のない表現です。確認してください: 「%1$s」。"
+
+msgid "Split the text into paragraphs or bullet points."
+msgstr "段落または箇条書きに分けてください。"

@@ -1,0 +1,374 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aict-woo-descriptions 2.0.1\n"
+"Language: nl_NL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "AI Central Tools"
+msgstr "AI Central Tools"
+
+msgid "Settings"
+msgstr "Instellingen"
+
+msgid "That does not look like an AI Central Tools API key (it starts with aict_)."
+msgstr "Dit lijkt geen API-sleutel van AI Central Tools (die begint met aict_)."
+
+msgid "AI Central Tools – Product Descriptions"
+msgstr "AI Central Tools – Productbeschrijvingen"
+
+msgid "API key"
+msgstr "API-sleutel"
+
+msgid "Leave empty to keep the saved key. Enter - to remove it."
+msgstr "Laat leeg om de opgeslagen sleutel te behouden. Vul - in om hem te verwijderen."
+
+msgid "Language"
+msgstr "Taal"
+
+msgid "Same as the site"
+msgstr "Zelfde als de site"
+
+msgid "Meta description"
+msgstr "Meta description"
+
+msgid "Add your API key in <a href=\"%s\">WooCommerce → AI Central Tools</a> first."
+msgstr "Voeg eerst je API-sleutel toe in <a href=\"%s\">WooCommerce → AI Central Tools</a>."
+
+msgid "A bulk draft for this product is waiting for review."
+msgstr "Voor dit product wacht een in bulk gemaakt concept op controle."
+
+msgid "Generate description (AI Central Tools)"
+msgstr "Beschrijving genereren (AI Central Tools)"
+
+msgid "Uses the product name, categories, attributes and short description. The result replaces the description in the editor; nothing is saved until you click Update."
+msgstr "Gebruikt de productnaam, categorieën, eigenschappen en korte beschrijving. Het resultaat vervangt de beschrijving in de editor; er wordt niets opgeslagen tot je op Bijwerken klikt."
+
+msgid "Writing… this takes 5–20 seconds."
+msgstr "Bezig met schrijven… dit duurt 5–20 seconden."
+
+msgid "Done. Check the text, then click Update to save."
+msgstr "Klaar. Controleer de tekst en klik op Bijwerken om op te slaan."
+
+msgid "Credits left: %d"
+msgstr "Resterend tegoed: %d"
+
+msgid "Replace the current description?"
+msgstr "De huidige beschrijving vervangen?"
+
+msgid "Could not generate the description."
+msgstr "De beschrijving kon niet worden gegenereerd."
+
+msgid "The API key is missing, wrong or revoked. Check it in WooCommerce → AI Central Tools."
+msgstr "De API-sleutel ontbreekt, is onjuist of is ingetrokken. Controleer hem in WooCommerce → AI Central Tools."
+
+msgid "The API needs a Pro plan or higher on aicentraltools.com."
+msgstr "De API vereist een Pro-abonnement of hoger op aicentraltools.com."
+
+msgid "Not enough credits in your AI Central Tools account. Buy a credit pack at aicentraltools.com/pricing/."
+msgstr "Niet genoeg tegoed in je AI Central Tools-account. Koop een tegoedbundel op aicentraltools.com/pricing/."
+
+msgid "Too many requests. Wait a minute and try again."
+msgstr "Te veel verzoeken. Wacht een minuut en probeer het opnieuw."
+
+msgid "Could not reach aicentraltools.com. Try again."
+msgstr "aicentraltools.com is niet bereikbaar. Probeer het opnieuw."
+
+msgid "The AI Central Tools API is not available right now."
+msgstr "De API van AI Central Tools is op dit moment niet beschikbaar."
+
+msgid "You cannot edit this product."
+msgstr "Je kunt dit product niet bewerken."
+
+msgid "Give the product a name first."
+msgstr "Geef het product eerst een naam."
+
+msgid "Generate descriptions (AI Central Tools)"
+msgstr "Beschrijvingen genereren (AI Central Tools)"
+
+msgid "Regenerate descriptions, also unchanged products (AI Central Tools)"
+msgstr "Beschrijvingen opnieuw genereren, ook voor ongewijzigde producten (AI Central Tools)"
+
+msgid "AI description drafts"
+msgstr "AI-beschrijvingsconcepten"
+
+msgid "Products queued for descriptions: %d. They are written in the background, a few at a time, and wait as drafts for your review."
+msgstr "Producten in de wachtrij: %d. De beschrijvingen worden op de achtergrond geschreven, een paar tegelijk, en wachten als concept op je controle."
+
+msgid "Still in the queue: %d."
+msgstr "Nog in de wachtrij: %d."
+
+msgid "Drafts ready for review: %d."
+msgstr "Concepten klaar voor controle: %d."
+
+msgid "Drafts that need your check: %d."
+msgstr "Concepten die je controle nodig hebben: %d."
+
+msgid "The queue stopped:"
+msgstr "De wachtrij is gestopt:"
+
+msgid "Review drafts"
+msgstr "Concepten controleren"
+
+msgid "Applied: %1$d. Kept for your check: %2$d."
+msgstr "Toegepast: %1$d. Bewaard voor controle: %2$d."
+
+msgid "Each draft waits here until you apply it; the live product description does not change before that. Edit the text if needed. A draft with a [verify: …] mark cannot be applied until you confirm or remove the claim."
+msgstr "Elk concept wacht hier tot je het toepast; tot dan verandert de productbeschrijving in de winkel niet. Bewerk de tekst als dat nodig is. Een concept met een markering [controleren: …] kan pas worden toegepast als je de bewering bevestigt of verwijdert."
+
+msgid "No drafts are waiting. Select products in Products and choose Generate descriptions (AI Central Tools) in Bulk actions."
+msgstr "Er wachten geen concepten. Selecteer producten onder Producten en kies Beschrijvingen genereren (AI Central Tools) bij Bulkacties."
+
+msgid "Apply all drafts without a [verify] mark"
+msgstr "Alle concepten zonder markering [controleren] toepassen"
+
+msgid "Product"
+msgstr "Product"
+
+msgid "Draft description"
+msgstr "Conceptbeschrijving"
+
+msgid "Needs your check: confirm or remove the [verify: …] claims in the text."
+msgstr "Heeft je controle nodig: bevestig of verwijder de beweringen met [controleren: …] in de tekst."
+
+msgid "Preview"
+msgstr "Voorbeeld"
+
+msgid "Apply"
+msgstr "Toepassen"
+
+msgid "Discard"
+msgstr "Verwerpen"
+
+msgid "Not written"
+msgstr "Niet geschreven"
+
+msgid "You cannot edit products."
+msgstr "Je kunt geen producten bewerken."
+
+msgid "Neither Yoast SEO nor Rank Math is active, so no meta description is written and no credit is spent on it."
+msgstr "Yoast SEO en Rank Math zijn geen van beide actief, dus er wordt geen meta description geschreven en er gaat geen tegoed aan op."
+
+msgid "Create an API key in your AI Central Tools account at %s and paste it here. The key works with the Pro plan (credits per run) or, when description packs are on sale, with a description pack (one description per product, meta description included). A failed run costs nothing."
+msgstr "Maak een API-sleutel aan in je AI Central Tools-account op %s en plak die hier. De sleutel werkt met het Pro-abonnement (tegoed per run) of, zodra beschrijvingspakketten te koop zijn, met een beschrijvingspakket (één beschrijving per product, meta description inbegrepen). Een mislukte run kost niets."
+
+msgid "Also write a meta description. It is saved to Yoast SEO or Rank Math when you update the product. With a description pack it is part of the same description; on the Pro plan it is one more run."
+msgstr "Schrijf ook een meta description. Die wordt opgeslagen in Yoast SEO of Rank Math als je het product bijwerkt. Met een beschrijvingspakket hoort die bij dezelfde beschrijving; met het Pro-abonnement is het één run extra."
+
+msgid "Plan: %s"
+msgstr "Abonnement: %s"
+
+msgid "Descriptions left in your packs: %d"
+msgstr "Resterende beschrijvingen in je pakketten: %d"
+
+msgid "Check my account"
+msgstr "Mijn account controleren"
+
+msgid "This account has no descriptions left. Buy a description pack (or the Pro plan) at aicentraltools.com."
+msgstr "Dit account heeft geen beschrijvingen meer. Koop een beschrijvingspakket (of het Pro-abonnement) op aicentraltools.com."
+
+msgid "Friendly"
+msgstr "Vriendelijk"
+
+msgid "Professional"
+msgstr "Professioneel"
+
+msgid "Premium"
+msgstr "Premium"
+
+msgid "Playful"
+msgstr "Speels"
+
+msgid "Technical"
+msgstr "Technisch"
+
+msgid "Plain and short"
+msgstr "Eenvoudig en kort"
+
+msgid "Tone"
+msgstr "Toon"
+
+msgid "No preference"
+msgstr "Geen voorkeur"
+
+msgid "Brand voice"
+msgstr "Merkstem"
+
+msgid "How your shop talks, in a sentence or two, for example: \"A family bakery. Warm, plain words, no superlatives, address the customer informally.\" It is saved once and used for every description. It changes the wording, never the facts."
+msgstr "Hoe je winkel praat, in een of twee zinnen, bijvoorbeeld: ‘Een familiebakkerij. Warme, eenvoudige woorden, geen superlatieven, we tutoyeren de klant.’ Wordt één keer opgeslagen en voor elke beschrijving gebruikt. Verandert de formulering, nooit de feiten."
+
+msgid "Bulk results"
+msgstr "Bulkresultaten"
+
+msgid "Apply automatically: put descriptions and translations from bulk runs live without the review step. A text with a [verify: …] mark still waits for you, and every replaced text is kept for Undo."
+msgstr "Automatisch toepassen: beschrijvingen en vertalingen uit bulkruns zonder controlestap live zetten. Een tekst met een [verify: …]-markering wacht nog steeds op je, en elke vervangen tekst wordt bewaard voor Ongedaan maken."
+
+msgid "Translations"
+msgstr "Vertalingen"
+
+msgid "%s is active: product descriptions can be translated into your shop's other languages from the product screen or with a bulk action. Each language is one API call (credits on the Pro plan)."
+msgstr "%s is actief: productbeschrijvingen kunnen vanuit het productscherm of met een bulkactie naar de andere talen van je winkel worden vertaald. Elke taal is één API-aanroep (credits op het Pro-abonnement)."
+
+msgid "Uses the product name, categories, attributes and short description. You see the new text next to the current one first; Apply puts it into the editor, and nothing is saved until you click Update."
+msgstr "Gebruikt de productnaam, categorieën, eigenschappen en korte beschrijving. Je ziet de nieuwe tekst eerst naast de huidige; Toepassen zet hem in de editor, en er wordt niets opgeslagen tot je op Bijwerken klikt."
+
+msgid "Preview: now and after Apply"
+msgstr "Voorbeeld: nu en na Toepassen"
+
+msgid "Now"
+msgstr "Nu"
+
+msgid "After Apply"
+msgstr "Na Toepassen"
+
+msgid "Earlier descriptions (Undo)"
+msgstr "Eerdere beschrijvingen (Ongedaan maken)"
+
+msgid "(empty)"
+msgstr "(leeg)"
+
+msgid "Restore"
+msgstr "Herstellen"
+
+msgid "Translate from the original product (the one in your default language in %s)."
+msgstr "Vertaal vanuit het originele product (dat in je standaardtaal in %s)."
+
+msgid "Languages"
+msgstr "Talen"
+
+msgid "not available"
+msgstr "niet beschikbaar"
+
+msgid "translation exists: the new text waits as a draft"
+msgstr "vertaling bestaat: de nieuwe tekst wacht als concept"
+
+msgid "no translation yet: a draft product is created"
+msgstr "nog geen vertaling: er wordt een conceptproduct aangemaakt"
+
+msgid "no translation yet: create it in your translation plugin first"
+msgstr "nog geen vertaling: maak die eerst aan in je vertaalplugin"
+
+msgid "Translate the description to these languages"
+msgstr "Beschrijving naar deze talen vertalen"
+
+msgid "Translates the saved description, name and short description: click Update first. One API call per language, in the background; results appear under WooCommerce → AI description drafts."
+msgstr "Vertaalt de opgeslagen beschrijving, naam en korte beschrijving: klik eerst op Bijwerken. Eén API-aanroep per taal, op de achtergrond; de resultaten verschijnen onder WooCommerce → AI-beschrijvingsconcepten."
+
+msgid "Applied in the editor. Click Update to save; the current text is kept for Undo."
+msgstr "Toegepast in de editor. Klik op Bijwerken om op te slaan; de huidige tekst wordt bewaard voor Ongedaan maken."
+
+msgid "Undo"
+msgstr "Ongedaan maken"
+
+msgid "The earlier text is back in the editor."
+msgstr "De eerdere tekst staat weer in de editor."
+
+msgid "Discarded. Nothing changed."
+msgstr "Verworpen. Er is niets veranderd."
+
+msgid "Put this earlier description back now? The current one is kept, so you can undo this too."
+msgstr "Deze eerdere beschrijving nu terugzetten? De huidige blijft bewaard, dus ook dit kun je ongedaan maken."
+
+msgid "Restored and saved."
+msgstr "Hersteld en opgeslagen."
+
+msgid "Queued. The translations are written in the background; see WooCommerce → AI description drafts."
+msgstr "In de wachtrij. De vertalingen worden op de achtergrond geschreven; zie WooCommerce → AI-beschrijvingsconcepten."
+
+msgid "Pick at least one language."
+msgstr "Kies minstens één taal."
+
+msgid "Only the original product (in the default language) is translated."
+msgstr "Alleen het originele product (in de standaardtaal) wordt vertaald."
+
+msgid "This product type gets no automatic translation draft. Create the translation in your translation plugin first, then translate again."
+msgstr "Voor dit producttype wordt geen automatisch vertaalconcept gemaakt. Maak de vertaling eerst aan in je vertaalplugin en vertaal daarna opnieuw."
+
+msgid "The product has no saved description to translate."
+msgstr "Het product heeft geen opgeslagen beschrijving om te vertalen."
+
+msgid "AI Central Tools does not write this language."
+msgstr "AI Central Tools schrijft deze taal niet."
+
+msgid "WPML or Polylang is not active (or products are not set as translatable)."
+msgstr "WPML noch Polylang is actief (of producten zijn niet als vertaalbaar ingesteld)."
+
+msgid "The translated product could not be created."
+msgstr "Het vertaalde product kon niet worden aangemaakt."
+
+msgid "The text came back empty or in another language. Nothing was charged; try again."
+msgstr "De tekst kwam leeg of in een andere taal terug. Er is niets in rekening gebracht; probeer het opnieuw."
+
+msgid "That earlier description is no longer there. Reload the page."
+msgstr "Die eerdere beschrijving bestaat niet meer. Laad de pagina opnieuw."
+
+msgid "Translate descriptions to the other languages (AI Central Tools)"
+msgstr "Beschrijvingen naar de andere talen vertalen (AI Central Tools)"
+
+msgid "Generate description (AI)"
+msgstr "Beschrijving genereren (AI)"
+
+msgid "Current run"
+msgstr "Huidige run"
+
+msgid "Done %1$d of %2$d. Drafts: %3$d. Applied: %4$d. New translations: %5$d. Unchanged, skipped: %6$d. Not written: %7$d."
+msgstr "Klaar %1$d van %2$d. Concepten: %3$d. Toegepast: %4$d. Nieuwe vertalingen: %5$d. Ongewijzigd, overgeslagen: %6$d. Niet geschreven: %7$d."
+
+msgid "Applied in this run"
+msgstr "Toegepast in deze run"
+
+msgid "The earlier description is back."
+msgstr "De eerdere beschrijving is terug."
+
+msgid "Apply automatically is on: drafts without a [verify: …] mark are applied as soon as they are written, and the earlier text is kept for Undo. Drafts with a mark wait here."
+msgstr "Automatisch toepassen staat aan: concepten zonder [verify: …]-markering worden toegepast zodra ze geschreven zijn, en de eerdere tekst wordt bewaard voor Ongedaan maken. Concepten met een markering wachten hier."
+
+msgid "Translation of %s"
+msgstr "Vertaling van %s"
+
+msgid "before a bulk draft was applied"
+msgstr "voordat een bulkconcept werd toegepast"
+
+msgid "before a translation was applied"
+msgstr "voordat een vertaling werd toegepast"
+
+msgid "before a restore"
+msgstr "vóór een herstel"
+
+msgid "before a generated text was saved"
+msgstr "voordat een gegenereerde tekst werd opgeslagen"
+
+msgid "Quality score: %1$s/100"
+msgstr "Kwaliteitsscore: %1$s/100"
+
+msgid "Nothing to improve."
+msgstr "Niets te verbeteren."
+
+msgid "Too short (%1$s characters). Aim for at least %2$s."
+msgstr "Te kort (%1$s tekens). Mik op minstens %2$s."
+
+msgid "Too long (%1$s characters). Shops cut descriptions after %2$s."
+msgstr "Te lang (%1$s tekens). Winkels knippen na %2$s."
+
+msgid "The product name is missing from the text."
+msgstr "De productnaam ontbreekt in de tekst."
+
+msgid "Facts from your input are not used: %1$s."
+msgstr "Gegevens uit je invoer niet gebruikt: %1$s."
+
+msgid "Remove the placeholder \"%1$s\"."
+msgstr "Verwijder de plaatshouder ‘%1$s’."
+
+msgid "Remove leftover formatting marks (#, **, `)."
+msgstr "Verwijder overgebleven opmaaktekens (#, **, `)."
+
+msgid "The meta description has %1$s characters. Aim for %2$s–%3$s."
+msgstr "De metabeschrijving heeft %1$s tekens. Mik op %2$s–%3$s."
+
+msgid "Check this claim, your input does not support it: \"%1$s\"."
+msgstr "Controleer deze bewering, je invoer onderbouwt haar niet: ‘%1$s’."
+
+msgid "Split the text into paragraphs or bullet points."
+msgstr "Verdeel de tekst in alinea’s of opsommingstekens."

@@ -1,0 +1,374 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aict-woo-descriptions 2.0.1\n"
+"Language: hi_IN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "AI Central Tools"
+msgstr "AI Central Tools"
+
+msgid "Settings"
+msgstr "सेटिंग्स"
+
+msgid "That does not look like an AI Central Tools API key (it starts with aict_)."
+msgstr "यह AI Central Tools की API कुंजी जैसी नहीं लगती (यह aict_ से शुरू होती है)।"
+
+msgid "AI Central Tools – Product Descriptions"
+msgstr "AI Central Tools – प्रोडक्ट विवरण"
+
+msgid "API key"
+msgstr "API कुंजी"
+
+msgid "Leave empty to keep the saved key. Enter - to remove it."
+msgstr "सहेजी गई कुंजी रखने के लिए खाली छोड़ें। उसे हटाने के लिए - दर्ज करें।"
+
+msgid "Language"
+msgstr "भाषा"
+
+msgid "Same as the site"
+msgstr "साइट के समान"
+
+msgid "Meta description"
+msgstr "मेटा डिस्क्रिप्शन"
+
+msgid "Add your API key in <a href=\"%s\">WooCommerce → AI Central Tools</a> first."
+msgstr "पहले <a href=\"%s\">WooCommerce → AI Central Tools</a> में अपनी API कुंजी जोड़ें।"
+
+msgid "A bulk draft for this product is waiting for review."
+msgstr "इस प्रोडक्ट के लिए बल्क में बना एक ड्राफ़्ट समीक्षा का इंतज़ार कर रहा है।"
+
+msgid "Generate description (AI Central Tools)"
+msgstr "विवरण जनरेट करें (AI Central Tools)"
+
+msgid "Uses the product name, categories, attributes and short description. The result replaces the description in the editor; nothing is saved until you click Update."
+msgstr "प्रोडक्ट का नाम, कैटेगरी, एट्रिब्यूट और छोटा विवरण इस्तेमाल करता है। नतीजा एडिटर में मौजूद विवरण की जगह ले लेता है; जब तक आप अपडेट पर क्लिक नहीं करते, कुछ भी सहेजा नहीं जाता।"
+
+msgid "Writing… this takes 5–20 seconds."
+msgstr "लिखा जा रहा है… इसमें 5–20 सेकंड लगते हैं।"
+
+msgid "Done. Check the text, then click Update to save."
+msgstr "हो गया। टेक्स्ट जाँचें, फिर सहेजने के लिए अपडेट पर क्लिक करें।"
+
+msgid "Credits left: %d"
+msgstr "बचे हुए क्रेडिट: %d"
+
+msgid "Replace the current description?"
+msgstr "मौजूदा विवरण बदलें?"
+
+msgid "Could not generate the description."
+msgstr "विवरण जनरेट नहीं किया जा सका।"
+
+msgid "The API key is missing, wrong or revoked. Check it in WooCommerce → AI Central Tools."
+msgstr "API कुंजी मौजूद नहीं है, गलत है या रद्द कर दी गई है। WooCommerce → AI Central Tools में इसे जाँचें।"
+
+msgid "The API needs a Pro plan or higher on aicentraltools.com."
+msgstr "API के लिए aicentraltools.com पर Pro प्लान या उससे ऊपर ज़रूरी है।"
+
+msgid "Not enough credits in your AI Central Tools account. Buy a credit pack at aicentraltools.com/pricing/."
+msgstr "आपके AI Central Tools खाते में पर्याप्त क्रेडिट नहीं हैं। aicentraltools.com/pricing/ पर क्रेडिट पैक खरीदें।"
+
+msgid "Too many requests. Wait a minute and try again."
+msgstr "बहुत ज़्यादा अनुरोध। एक मिनट रुकें और फिर से कोशिश करें।"
+
+msgid "Could not reach aicentraltools.com. Try again."
+msgstr "aicentraltools.com तक नहीं पहुँचा जा सका। फिर से कोशिश करें।"
+
+msgid "The AI Central Tools API is not available right now."
+msgstr "AI Central Tools API अभी उपलब्ध नहीं है।"
+
+msgid "You cannot edit this product."
+msgstr "आप इस प्रोडक्ट को संपादित नहीं कर सकते।"
+
+msgid "Give the product a name first."
+msgstr "पहले प्रोडक्ट को नाम दें।"
+
+msgid "Generate descriptions (AI Central Tools)"
+msgstr "विवरण जनरेट करें (AI Central Tools)"
+
+msgid "Regenerate descriptions, also unchanged products (AI Central Tools)"
+msgstr "विवरण फिर से जनरेट करें, बिना बदलाव वाले प्रोडक्ट के भी (AI Central Tools)"
+
+msgid "AI description drafts"
+msgstr "AI विवरण ड्राफ़्ट"
+
+msgid "Products queued for descriptions: %d. They are written in the background, a few at a time, and wait as drafts for your review."
+msgstr "कतार में प्रोडक्ट: %d। विवरण बैकग्राउंड में, कुछ-कुछ करके लिखे जाते हैं और ड्राफ़्ट के रूप में आपकी समीक्षा का इंतज़ार करते हैं।"
+
+msgid "Still in the queue: %d."
+msgstr "अभी भी कतार में: %d।"
+
+msgid "Drafts ready for review: %d."
+msgstr "समीक्षा के लिए तैयार ड्राफ़्ट: %d।"
+
+msgid "Drafts that need your check: %d."
+msgstr "जिन ड्राफ़्ट को आपकी जाँच चाहिए: %d।"
+
+msgid "The queue stopped:"
+msgstr "कतार रुक गई:"
+
+msgid "Review drafts"
+msgstr "ड्राफ़्ट की समीक्षा करें"
+
+msgid "Applied: %1$d. Kept for your check: %2$d."
+msgstr "लागू किए गए: %1$d। आपकी जाँच के लिए रखे गए: %2$d।"
+
+msgid "Each draft waits here until you apply it; the live product description does not change before that. Edit the text if needed. A draft with a [verify: …] mark cannot be applied until you confirm or remove the claim."
+msgstr "हर ड्राफ़्ट यहाँ तब तक इंतज़ार करता है जब तक आप उसे लागू नहीं करते; तब तक स्टोर में प्रोडक्ट का विवरण नहीं बदलता। ज़रूरत हो तो टेक्स्ट संपादित करें। [verify: …] निशान वाला ड्राफ़्ट तब तक लागू नहीं किया जा सकता जब तक आप उस दावे की पुष्टि न करें या उसे हटा न दें।"
+
+msgid "No drafts are waiting. Select products in Products and choose Generate descriptions (AI Central Tools) in Bulk actions."
+msgstr "कोई ड्राफ़्ट इंतज़ार में नहीं है। प्रोडक्ट्स में प्रोडक्ट चुनें और बल्क क्रियाओं में विवरण जनरेट करें (AI Central Tools) चुनें।"
+
+msgid "Apply all drafts without a [verify] mark"
+msgstr "[verify] निशान के बिना सभी ड्राफ़्ट लागू करें"
+
+msgid "Product"
+msgstr "प्रोडक्ट"
+
+msgid "Draft description"
+msgstr "विवरण का ड्राफ़्ट"
+
+msgid "Needs your check: confirm or remove the [verify: …] claims in the text."
+msgstr "आपकी जाँच चाहिए: टेक्स्ट में [verify: …] वाले दावों की पुष्टि करें या उन्हें हटाएँ।"
+
+msgid "Preview"
+msgstr "पूर्वावलोकन"
+
+msgid "Apply"
+msgstr "लागू करें"
+
+msgid "Discard"
+msgstr "हटाएँ"
+
+msgid "Not written"
+msgstr "नहीं लिखा गया"
+
+msgid "You cannot edit products."
+msgstr "आप प्रोडक्ट संपादित नहीं कर सकते।"
+
+msgid "Neither Yoast SEO nor Rank Math is active, so no meta description is written and no credit is spent on it."
+msgstr "न Yoast SEO सक्रिय है, न Rank Math, इसलिए मेटा डिस्क्रिप्शन नहीं लिखा जाता और उस पर कोई क्रेडिट खर्च नहीं होता।"
+
+msgid "Create an API key in your AI Central Tools account at %s and paste it here. The key works with the Pro plan (credits per run) or, when description packs are on sale, with a description pack (one description per product, meta description included). A failed run costs nothing."
+msgstr "%s पर अपने AI Central Tools खाते में API कुंजी बनाएँ और यहाँ पेस्ट करें। कुंजी Pro प्लान (हर रन पर क्रेडिट) के साथ, या जब विवरण पैक बिक्री पर हों तब विवरण पैक (हर उत्पाद के लिए एक विवरण, मेटा डिस्क्रिप्शन सहित) के साथ काम करती है। असफल रन का कोई शुल्क नहीं लगता।"
+
+msgid "Also write a meta description. It is saved to Yoast SEO or Rank Math when you update the product. With a description pack it is part of the same description; on the Pro plan it is one more run."
+msgstr "मेटा डिस्क्रिप्शन भी लिखें। उत्पाद अपडेट करने पर यह Yoast SEO या Rank Math में सहेजा जाता है। विवरण पैक में यह उसी विवरण का हिस्सा है; Pro प्लान में यह एक अतिरिक्त रन है।"
+
+msgid "Plan: %s"
+msgstr "प्लान: %s"
+
+msgid "Descriptions left in your packs: %d"
+msgstr "आपके पैक में बचे विवरण: %d"
+
+msgid "Check my account"
+msgstr "मेरा खाता जाँचें"
+
+msgid "This account has no descriptions left. Buy a description pack (or the Pro plan) at aicentraltools.com."
+msgstr "इस खाते में अब कोई विवरण नहीं बचा है। aicentraltools.com पर विवरण पैक (या Pro प्लान) खरीदें।"
+
+msgid "Friendly"
+msgstr "मैत्रीपूर्ण"
+
+msgid "Professional"
+msgstr "पेशेवर"
+
+msgid "Premium"
+msgstr "प्रीमियम"
+
+msgid "Playful"
+msgstr "चंचल"
+
+msgid "Technical"
+msgstr "तकनीकी"
+
+msgid "Plain and short"
+msgstr "सरल और छोटा"
+
+msgid "Tone"
+msgstr "लहजा"
+
+msgid "No preference"
+msgstr "कोई पसंद नहीं"
+
+msgid "Brand voice"
+msgstr "ब्रांड की आवाज़"
+
+msgid "How your shop talks, in a sentence or two, for example: \"A family bakery. Warm, plain words, no superlatives, address the customer informally.\" It is saved once and used for every description. It changes the wording, never the facts."
+msgstr "आपकी दुकान कैसे बात करती है, एक-दो वाक्यों में, उदाहरण: \"एक पारिवारिक बेकरी। गर्मजोशी भरे, सरल शब्द, कोई बढ़ा-चढ़ाकर बात नहीं, ग्राहक से अपनेपन से बात।\" यह एक बार सहेजी जाती है और हर विवरण में इस्तेमाल होती है। यह शब्द बदलती है, तथ्य कभी नहीं।"
+
+msgid "Bulk results"
+msgstr "बल्क परिणाम"
+
+msgid "Apply automatically: put descriptions and translations from bulk runs live without the review step. A text with a [verify: …] mark still waits for you, and every replaced text is kept for Undo."
+msgstr "अपने-आप लागू करें: बल्क रन से बने विवरण और अनुवाद बिना समीक्षा के लाइव करें। [verify: …] निशान वाला टेक्स्ट फिर भी आपका इंतज़ार करता है, और बदला गया हर टेक्स्ट पूर्ववत करने के लिए रखा जाता है।"
+
+msgid "Translations"
+msgstr "अनुवाद"
+
+msgid "%s is active: product descriptions can be translated into your shop's other languages from the product screen or with a bulk action. Each language is one API call (credits on the Pro plan)."
+msgstr "%s सक्रिय है: उत्पाद विवरणों का आपकी दुकान की दूसरी भाषाओं में अनुवाद उत्पाद स्क्रीन से या बल्क एक्शन से किया जा सकता है। हर भाषा एक API कॉल है (Pro प्लान पर क्रेडिट)।"
+
+msgid "Uses the product name, categories, attributes and short description. You see the new text next to the current one first; Apply puts it into the editor, and nothing is saved until you click Update."
+msgstr "उत्पाद का नाम, श्रेणियाँ, विशेषताएँ और छोटा विवरण इस्तेमाल करता है। पहले आप नया टेक्स्ट मौजूदा टेक्स्ट के बगल में देखते हैं; लागू करें उसे एडिटर में डालता है, और अपडेट पर क्लिक करने तक कुछ भी सहेजा नहीं जाता।"
+
+msgid "Preview: now and after Apply"
+msgstr "पूर्वावलोकन: अभी और लागू करने के बाद"
+
+msgid "Now"
+msgstr "अभी"
+
+msgid "After Apply"
+msgstr "लागू करने के बाद"
+
+msgid "Earlier descriptions (Undo)"
+msgstr "पिछले विवरण (पूर्ववत करें)"
+
+msgid "(empty)"
+msgstr "(खाली)"
+
+msgid "Restore"
+msgstr "पुनर्स्थापित करें"
+
+msgid "Translate from the original product (the one in your default language in %s)."
+msgstr "मूल उत्पाद से अनुवाद करें (%s में आपकी डिफ़ॉल्ट भाषा वाला)।"
+
+msgid "Languages"
+msgstr "भाषाएँ"
+
+msgid "not available"
+msgstr "उपलब्ध नहीं"
+
+msgid "translation exists: the new text waits as a draft"
+msgstr "अनुवाद मौजूद है: नया टेक्स्ट ड्राफ़्ट के रूप में इंतज़ार करता है"
+
+msgid "no translation yet: a draft product is created"
+msgstr "अभी अनुवाद नहीं: एक ड्राफ़्ट उत्पाद बनाया जाता है"
+
+msgid "no translation yet: create it in your translation plugin first"
+msgstr "अभी अनुवाद नहीं: पहले अपने अनुवाद प्लगइन में बनाएँ"
+
+msgid "Translate the description to these languages"
+msgstr "विवरण का इन भाषाओं में अनुवाद करें"
+
+msgid "Translates the saved description, name and short description: click Update first. One API call per language, in the background; results appear under WooCommerce → AI description drafts."
+msgstr "सहेजे गए विवरण, नाम और छोटे विवरण का अनुवाद करता है: पहले अपडेट पर क्लिक करें। हर भाषा के लिए एक API कॉल, बैकग्राउंड में; परिणाम WooCommerce → AI विवरण ड्राफ़्ट में दिखते हैं।"
+
+msgid "Applied in the editor. Click Update to save; the current text is kept for Undo."
+msgstr "एडिटर में लागू किया गया। सहेजने के लिए अपडेट पर क्लिक करें; मौजूदा टेक्स्ट पूर्ववत करने के लिए रखा गया है।"
+
+msgid "Undo"
+msgstr "पूर्ववत करें"
+
+msgid "The earlier text is back in the editor."
+msgstr "पिछला टेक्स्ट एडिटर में वापस आ गया है।"
+
+msgid "Discarded. Nothing changed."
+msgstr "छोड़ दिया गया। कुछ नहीं बदला।"
+
+msgid "Put this earlier description back now? The current one is kept, so you can undo this too."
+msgstr "यह पिछला विवरण अभी वापस लाएँ? मौजूदा विवरण रखा जाएगा, इसलिए इसे भी पूर्ववत किया जा सकता है।"
+
+msgid "Restored and saved."
+msgstr "पुनर्स्थापित और सहेजा गया।"
+
+msgid "Queued. The translations are written in the background; see WooCommerce → AI description drafts."
+msgstr "कतार में जोड़ा गया। अनुवाद बैकग्राउंड में लिखे जाते हैं; WooCommerce → AI विवरण ड्राफ़्ट देखें।"
+
+msgid "Pick at least one language."
+msgstr "कम से कम एक भाषा चुनें।"
+
+msgid "Only the original product (in the default language) is translated."
+msgstr "केवल मूल उत्पाद (डिफ़ॉल्ट भाषा में) का अनुवाद होता है।"
+
+msgid "This product type gets no automatic translation draft. Create the translation in your translation plugin first, then translate again."
+msgstr "इस प्रकार के उत्पाद के लिए अनुवाद ड्राफ़्ट अपने-आप नहीं बनता। पहले अपने अनुवाद प्लगइन में अनुवाद बनाएँ, फिर दोबारा अनुवाद करें।"
+
+msgid "The product has no saved description to translate."
+msgstr "इस उत्पाद में अनुवाद के लिए कोई सहेजा गया विवरण नहीं है।"
+
+msgid "AI Central Tools does not write this language."
+msgstr "AI Central Tools इस भाषा में नहीं लिखता।"
+
+msgid "WPML or Polylang is not active (or products are not set as translatable)."
+msgstr "न WPML सक्रिय है न Polylang (या उत्पाद अनुवाद-योग्य के रूप में सेट नहीं हैं)।"
+
+msgid "The translated product could not be created."
+msgstr "अनूदित उत्पाद नहीं बनाया जा सका।"
+
+msgid "The text came back empty or in another language. Nothing was charged; try again."
+msgstr "टेक्स्ट खाली या किसी दूसरी भाषा में लौटा। कोई शुल्क नहीं लगा; फिर से कोशिश करें।"
+
+msgid "That earlier description is no longer there. Reload the page."
+msgstr "वह पिछला विवरण अब मौजूद नहीं है। पेज फिर से लोड करें।"
+
+msgid "Translate descriptions to the other languages (AI Central Tools)"
+msgstr "विवरणों का दूसरी भाषाओं में अनुवाद करें (AI Central Tools)"
+
+msgid "Generate description (AI)"
+msgstr "विवरण बनाएँ (AI)"
+
+msgid "Current run"
+msgstr "मौजूदा रन"
+
+msgid "Done %1$d of %2$d. Drafts: %3$d. Applied: %4$d. New translations: %5$d. Unchanged, skipped: %6$d. Not written: %7$d."
+msgstr "%2$d में से %1$d पूरे। ड्राफ़्ट: %3$d। लागू: %4$d। नए अनुवाद: %5$d। बिना बदलाव, छोड़े गए: %6$d। नहीं लिखे गए: %7$d।"
+
+msgid "Applied in this run"
+msgstr "इस रन में लागू किए गए"
+
+msgid "The earlier description is back."
+msgstr "पिछला विवरण वापस आ गया है।"
+
+msgid "Apply automatically is on: drafts without a [verify: …] mark are applied as soon as they are written, and the earlier text is kept for Undo. Drafts with a mark wait here."
+msgstr "अपने-आप लागू करना चालू है: [verify: …] निशान के बिना ड्राफ़्ट लिखते ही लागू हो जाते हैं, और पिछला टेक्स्ट पूर्ववत करने के लिए रखा जाता है। निशान वाले ड्राफ़्ट यहाँ इंतज़ार करते हैं।"
+
+msgid "Translation of %s"
+msgstr "%s का अनुवाद"
+
+msgid "before a bulk draft was applied"
+msgstr "बल्क ड्राफ़्ट लागू होने से पहले"
+
+msgid "before a translation was applied"
+msgstr "अनुवाद लागू होने से पहले"
+
+msgid "before a restore"
+msgstr "पुनर्स्थापना से पहले"
+
+msgid "before a generated text was saved"
+msgstr "बनाया गया टेक्स्ट सहेजे जाने से पहले"
+
+msgid "Quality score: %1$s/100"
+msgstr "गुणवत्ता स्कोर: %1$s/100"
+
+msgid "Nothing to improve."
+msgstr "सुधार की ज़रूरत नहीं।"
+
+msgid "Too short (%1$s characters). Aim for at least %2$s."
+msgstr "बहुत छोटा (%1$s अक्षर)। कम से कम %2$s का लक्ष्य रखें।"
+
+msgid "Too long (%1$s characters). Shops cut descriptions after %2$s."
+msgstr "बहुत लंबा (%1$s अक्षर)। दुकानें %2$s के बाद विवरण काट देती हैं।"
+
+msgid "The product name is missing from the text."
+msgstr "पाठ में उत्पाद का नाम नहीं है।"
+
+msgid "Facts from your input are not used: %1$s."
+msgstr "आपके इनपुट की जानकारी इस्तेमाल नहीं हुई: %1$s।"
+
+msgid "Remove the placeholder \"%1$s\"."
+msgstr "प्लेसहोल्डर \"%1$s\" हटाएँ।"
+
+msgid "Remove leftover formatting marks (#, **, `)."
+msgstr "बचे हुए फ़ॉर्मैटिंग चिह्न (#, **, `) हटाएँ।"
+
+msgid "The meta description has %1$s characters. Aim for %2$s–%3$s."
+msgstr "मेटा विवरण में %1$s अक्षर हैं। %2$s–%3$s का लक्ष्य रखें।"
+
+msgid "Check this claim, your input does not support it: \"%1$s\"."
+msgstr "इस दावे की जाँच करें, आपका इनपुट इसका समर्थन नहीं करता: \"%1$s\"।"
+
+msgid "Split the text into paragraphs or bullet points."
+msgstr "पाठ को अनुच्छेदों या बुलेट पॉइंट में बाँटें।"

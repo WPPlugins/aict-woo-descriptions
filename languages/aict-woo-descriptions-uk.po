@@ -1,0 +1,365 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: aict-woo-descriptions 2.0.1\n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "AI Central Tools"
+msgstr "AI Central Tools"
+
+msgid "Settings"
+msgstr "Налаштування"
+
+msgid "That does not look like an AI Central Tools API key (it starts with aict_)."
+msgstr "Це не схоже на API-ключ AI Central Tools (він починається з aict_)."
+
+msgid "AI Central Tools – Product Descriptions"
+msgstr "AI Central Tools – Описи товарів"
+
+msgid "Create an API key in your AI Central Tools account at %s and paste it here. The key works with the Pro plan (credits per run) or, when description packs are on sale, with a description pack (one description per product, meta description included). A failed run costs nothing."
+msgstr "Створіть API-ключ у своєму обліковому записі AI Central Tools на %s і вставте його сюди. Ключ працює з тарифом Pro (кредити за запуск) або, коли пакети описів у продажу, з пакетом описів (один опис на товар, метаопис включено). Невдалий запуск нічого не коштує."
+
+msgid "API key"
+msgstr "API-ключ"
+
+msgid "Leave empty to keep the saved key. Enter - to remove it."
+msgstr "Залиште порожнім, щоб зберегти поточний ключ. Введіть -, щоб видалити його."
+
+msgid "Language"
+msgstr "Мова"
+
+msgid "Same as the site"
+msgstr "Як на сайті"
+
+msgid "Meta description"
+msgstr "Метаопис"
+
+msgid "Also write a meta description. It is saved to Yoast SEO or Rank Math when you update the product. With a description pack it is part of the same description; on the Pro plan it is one more run."
+msgstr "Також писати метаопис. Він зберігається в Yoast SEO або Rank Math, коли ви оновлюєте товар. З пакетом описів він входить до того самого опису; на тарифі Pro це ще один запуск."
+
+msgid "Neither Yoast SEO nor Rank Math is active, so no meta description is written and no credit is spent on it."
+msgstr "Ні Yoast SEO, ні Rank Math не активний, тому метаопис не пишеться і кредити на нього не витрачаються."
+
+msgid "You cannot edit products."
+msgstr "Ви не можете редагувати товари."
+
+msgid "Plan: %s"
+msgstr "Тариф: %s"
+
+msgid "Descriptions left in your packs: %d"
+msgstr "Описів у ваших пакетах залишилось: %d"
+
+msgid "Credits left: %d"
+msgstr "Кредитів залишилось: %d"
+
+msgid "Check my account"
+msgstr "Перевірити мій обліковий запис"
+
+msgid "Add your API key in <a href=\"%s\">WooCommerce → AI Central Tools</a> first."
+msgstr "Спершу додайте свій API-ключ у <a href=\"%s\">WooCommerce → AI Central Tools</a>."
+
+msgid "A bulk draft for this product is waiting for review."
+msgstr "Масова чернетка для цього товару чекає на перевірку."
+
+msgid "Generate description (AI Central Tools)"
+msgstr "Створити опис (AI Central Tools)"
+
+msgid "Apply"
+msgstr "Застосувати"
+
+msgid "Discard"
+msgstr "Відхилити"
+
+msgid "Writing… this takes 5–20 seconds."
+msgstr "Пишемо… це займає 5–20 секунд."
+
+msgid "Done. Check the text, then click Update to save."
+msgstr "Готово. Перевірте текст, потім натисніть «Оновити», щоб зберегти."
+
+msgid "Could not generate the description."
+msgstr "Не вдалося створити опис."
+
+msgid "The API key is missing, wrong or revoked. Check it in WooCommerce → AI Central Tools."
+msgstr "API-ключ відсутній, неправильний або відкликаний. Перевірте його у WooCommerce → AI Central Tools."
+
+msgid "The API needs a Pro plan or higher on aicentraltools.com."
+msgstr "API потребує тарифу Pro або вищого на aicentraltools.com."
+
+msgid "This account has no descriptions left. Buy a description pack (or the Pro plan) at aicentraltools.com."
+msgstr "У цьому обліковому записі не залишилось описів. Купіть пакет описів (або тариф Pro) на aicentraltools.com."
+
+msgid "Not enough credits in your AI Central Tools account. Buy a credit pack at aicentraltools.com/pricing/."
+msgstr "Недостатньо кредитів у вашому обліковому записі AI Central Tools. Купіть пакет кредитів на aicentraltools.com/pricing/."
+
+msgid "Too many requests. Wait a minute and try again."
+msgstr "Забагато запитів. Зачекайте хвилину і спробуйте знову."
+
+msgid "Could not reach aicentraltools.com. Try again."
+msgstr "Не вдалося з'єднатися з aicentraltools.com. Спробуйте знову."
+
+msgid "The AI Central Tools API is not available right now."
+msgstr "API AI Central Tools зараз недоступний."
+
+msgid "You cannot edit this product."
+msgstr "Ви не можете редагувати цей товар."
+
+msgid "Give the product a name first."
+msgstr "Спершу дайте товару назву."
+
+msgid "Generate descriptions (AI Central Tools)"
+msgstr "Створити описи (AI Central Tools)"
+
+msgid "Regenerate descriptions, also unchanged products (AI Central Tools)"
+msgstr "Створити описи заново, також для незмінених товарів (AI Central Tools)"
+
+msgid "AI description drafts"
+msgstr "Чернетки описів від ШІ"
+
+msgid "Products queued for descriptions: %d. They are written in the background, a few at a time, and wait as drafts for your review."
+msgstr "Товарів у черзі на описи: %d. Вони пишуться у фоні, по кілька за раз, і чекають як чернетки на вашу перевірку."
+
+msgid "Still in the queue: %d."
+msgstr "Ще в черзі: %d."
+
+msgid "Drafts ready for review: %d."
+msgstr "Чернеток готово до перевірки: %d."
+
+msgid "Drafts that need your check: %d."
+msgstr "Чернеток, які потребують вашої перевірки: %d."
+
+msgid "The queue stopped:"
+msgstr "Черга зупинилась:"
+
+msgid "Review drafts"
+msgstr "Переглянути чернетки"
+
+msgid "Applied: %1$d. Kept for your check: %2$d."
+msgstr "Застосовано: %1$d. Залишено для вашої перевірки: %2$d."
+
+msgid "Each draft waits here until you apply it; the live product description does not change before that. Edit the text if needed. A draft with a [verify: …] mark cannot be applied until you confirm or remove the claim."
+msgstr "Кожна чернетка чекає тут, доки ви її не застосуєте; опис товару на сайті до того не змінюється. За потреби відредагуйте текст. Чернетку з позначкою [verify: …] не можна застосувати, доки ви не підтвердите або не видалите твердження."
+
+msgid "No drafts are waiting. Select products in Products and choose Generate descriptions (AI Central Tools) in Bulk actions."
+msgstr "Немає чернеток, що чекають. Виберіть товари в розділі «Товари» і виберіть «Створити описи (AI Central Tools)» у масових діях."
+
+msgid "Apply all drafts without a [verify] mark"
+msgstr "Застосувати всі чернетки без позначки [verify]"
+
+msgid "Product"
+msgstr "Товар"
+
+msgid "Draft description"
+msgstr "Чернетка опису"
+
+msgid "Needs your check: confirm or remove the [verify: …] claims in the text."
+msgstr "Потребує вашої перевірки: підтвердьте або видаліть твердження [verify: …] у тексті."
+
+msgid "Not written"
+msgstr "Не написано"
+
+msgid "Friendly"
+msgstr "Дружній"
+
+msgid "Professional"
+msgstr "Професійний"
+
+msgid "Premium"
+msgstr "Преміальний"
+
+msgid "Playful"
+msgstr "Грайливий"
+
+msgid "Technical"
+msgstr "Технічний"
+
+msgid "Plain and short"
+msgstr "Простий і короткий"
+
+msgid "Tone"
+msgstr "Тон"
+
+msgid "No preference"
+msgstr "Без переваг"
+
+msgid "Brand voice"
+msgstr "Голос бренду"
+
+msgid "How your shop talks, in a sentence or two, for example: \"A family bakery. Warm, plain words, no superlatives, address the customer informally.\" It is saved once and used for every description. It changes the wording, never the facts."
+msgstr "Як говорить ваш магазин, одним-двома реченнями, наприклад: «Сімейна пекарня. Теплі, прості слова, без найвищих ступенів, звертаємось до покупця на ти». Зберігається один раз і використовується для кожного опису. Змінює формулювання, але ніколи не факти."
+
+msgid "Bulk results"
+msgstr "Результати масової обробки"
+
+msgid "Apply automatically: put descriptions and translations from bulk runs live without the review step. A text with a [verify: …] mark still waits for you, and every replaced text is kept for Undo."
+msgstr "Застосовувати автоматично: публікувати описи й переклади з масових запусків без кроку перевірки. Текст із позначкою [verify: …] однаково чекає на вас, а кожен замінений текст зберігається для скасування."
+
+msgid "Translations"
+msgstr "Переклади"
+
+msgid "%s is active: product descriptions can be translated into your shop's other languages from the product screen or with a bulk action. Each language is one API call (credits on the Pro plan)."
+msgstr "%s активний: описи товарів можна перекласти іншими мовами магазину зі сторінки товару або масовою дією. Кожна мова — один виклик API (кредити на тарифі Pro)."
+
+msgid "Uses the product name, categories, attributes and short description. You see the new text next to the current one first; Apply puts it into the editor, and nothing is saved until you click Update."
+msgstr "Використовує назву товару, категорії, атрибути й короткий опис. Спершу ви бачите новий текст поруч із поточним; «Застосувати» вставляє його в редактор, і нічого не зберігається, доки ви не натиснете «Оновити»."
+
+msgid "Preview: now and after Apply"
+msgstr "Попередній перегляд: зараз і після застосування"
+
+msgid "Now"
+msgstr "Зараз"
+
+msgid "After Apply"
+msgstr "Після застосування"
+
+msgid "Earlier descriptions (Undo)"
+msgstr "Попередні описи (Скасувати)"
+
+msgid "(empty)"
+msgstr "(порожньо)"
+
+msgid "Restore"
+msgstr "Відновити"
+
+msgid "Translate from the original product (the one in your default language in %s)."
+msgstr "Перекладайте з оригінального товару (того, що мовою за замовчуванням у %s)."
+
+msgid "Languages"
+msgstr "Мови"
+
+msgid "not available"
+msgstr "недоступно"
+
+msgid "translation exists: the new text waits as a draft"
+msgstr "переклад існує: новий текст чекає як чернетка"
+
+msgid "no translation yet: a draft product is created"
+msgstr "перекладу ще немає: буде створено товар-чернетку"
+
+msgid "no translation yet: create it in your translation plugin first"
+msgstr "перекладу ще немає: спершу створіть його в плагіні перекладу"
+
+msgid "Translate the description to these languages"
+msgstr "Перекласти опис цими мовами"
+
+msgid "Translates the saved description, name and short description: click Update first. One API call per language, in the background; results appear under WooCommerce → AI description drafts."
+msgstr "Перекладає збережений опис, назву й короткий опис: спершу натисніть «Оновити». Один виклик API на мову, у фоні; результати з'являться у WooCommerce → Чернетки описів від ШІ."
+
+msgid "Applied in the editor. Click Update to save; the current text is kept for Undo."
+msgstr "Застосовано в редакторі. Натисніть «Оновити», щоб зберегти; поточний текст збережено для скасування."
+
+msgid "Undo"
+msgstr "Скасувати"
+
+msgid "The earlier text is back in the editor."
+msgstr "Попередній текст знову в редакторі."
+
+msgid "Discarded. Nothing changed."
+msgstr "Відхилено. Нічого не змінилось."
+
+msgid "Put this earlier description back now? The current one is kept, so you can undo this too."
+msgstr "Повернути цей попередній опис зараз? Поточний збережеться, тож і це можна буде скасувати."
+
+msgid "Restored and saved."
+msgstr "Відновлено і збережено."
+
+msgid "Queued. The translations are written in the background; see WooCommerce → AI description drafts."
+msgstr "У черзі. Переклади пишуться у фоні; див. WooCommerce → Чернетки описів від ШІ."
+
+msgid "Pick at least one language."
+msgstr "Виберіть хоча б одну мову."
+
+msgid "Only the original product (in the default language) is translated."
+msgstr "Перекладається лише оригінальний товар (мовою за замовчуванням)."
+
+msgid "This product type gets no automatic translation draft. Create the translation in your translation plugin first, then translate again."
+msgstr "Для цього типу товару чернетка перекладу не створюється автоматично. Спершу створіть переклад у плагіні перекладу, потім перекладіть знову."
+
+msgid "The product has no saved description to translate."
+msgstr "Товар не має збереженого опису для перекладу."
+
+msgid "AI Central Tools does not write this language."
+msgstr "AI Central Tools не пише цією мовою."
+
+msgid "WPML or Polylang is not active (or products are not set as translatable)."
+msgstr "Ні WPML, ні Polylang не активний (або товари не налаштовані як перекладні)."
+
+msgid "The translated product could not be created."
+msgstr "Не вдалося створити перекладений товар."
+
+msgid "The text came back empty or in another language. Nothing was charged; try again."
+msgstr "Текст повернувся порожнім або іншою мовою. Нічого не списано; спробуйте ще раз."
+
+msgid "That earlier description is no longer there. Reload the page."
+msgstr "Цього попереднього опису більше немає. Перезавантажте сторінку."
+
+msgid "Translate descriptions to the other languages (AI Central Tools)"
+msgstr "Перекласти описи іншими мовами (AI Central Tools)"
+
+msgid "Generate description (AI)"
+msgstr "Створити опис (ШІ)"
+
+msgid "Current run"
+msgstr "Поточний запуск"
+
+msgid "Done %1$d of %2$d. Drafts: %3$d. Applied: %4$d. New translations: %5$d. Unchanged, skipped: %6$d. Not written: %7$d."
+msgstr "Готово %1$d з %2$d. Чернетки: %3$d. Застосовано: %4$d. Нові переклади: %5$d. Без змін, пропущено: %6$d. Не написано: %7$d."
+
+msgid "Applied in this run"
+msgstr "Застосовано в цьому запуску"
+
+msgid "The earlier description is back."
+msgstr "Попередній опис повернувся."
+
+msgid "Apply automatically is on: drafts without a [verify: …] mark are applied as soon as they are written, and the earlier text is kept for Undo. Drafts with a mark wait here."
+msgstr "Автоматичне застосування увімкнено: чернетки без позначки [verify: …] застосовуються одразу після написання, а попередній текст зберігається для скасування. Чернетки з позначкою чекають тут."
+
+msgid "Translation of %s"
+msgstr "Переклад товару %s"
+
+msgid "before a bulk draft was applied"
+msgstr "до застосування масової чернетки"
+
+msgid "before a translation was applied"
+msgstr "до застосування перекладу"
+
+msgid "before a restore"
+msgstr "до відновлення"
+
+msgid "before a generated text was saved"
+msgstr "до збереження створеного тексту"
+
+msgid "Quality score: %1$s/100"
+msgstr "Оцінка якості: %1$s/100"
+
+msgid "Nothing to improve."
+msgstr "Покращувати нічого."
+
+msgid "Too short (%1$s characters). Aim for at least %2$s."
+msgstr "Занадто коротко (%1$s символів). Прагніть щонайменше до %2$s."
+
+msgid "Too long (%1$s characters). Shops cut descriptions after %2$s."
+msgstr "Занадто довго (%1$s символів). Магазини обрізають опис після %2$s."
+
+msgid "The product name is missing from the text."
+msgstr "У тексті немає назви товару."
+
+msgid "Facts from your input are not used: %1$s."
+msgstr "Не використано дані з вашого введення: %1$s."
+
+msgid "Remove the placeholder \"%1$s\"."
+msgstr "Видаліть заповнювач «%1$s»."
+
+msgid "Remove leftover formatting marks (#, **, `)."
+msgstr "Видаліть залишки знаків форматування (#, **, `)."
+
+msgid "The meta description has %1$s characters. Aim for %2$s–%3$s."
+msgstr "Мета-опис має %1$s символів. Прагніть до %2$s–%3$s."
+
+msgid "Check this claim, your input does not support it: \"%1$s\"."
+msgstr "Перевірте це твердження, ваше введення його не підтверджує: «%1$s»."
+
+msgid "Split the text into paragraphs or bullet points."
+msgstr "Розбийте текст на абзаци або пункти списку."

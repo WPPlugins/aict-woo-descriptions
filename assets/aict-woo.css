@@ -1,0 +1,11 @@
+/* AI Central Tools – Product Descriptions: preview dialog, before/after panes, progress. WP admin only. */
+.aict-woo-dialog { max-width: min(1100px, 94vw); width: 100%; border: 1px solid #c3c4c7; border-radius: 4px; padding: 16px 20px; }
+.aict-woo-dialog::backdrop { background: rgba(0, 0, 0, .45); }
+.aict-woo-compare { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 12px; margin: 8px 0; }
+.aict-woo-pane { border: 1px solid #dcdcde; background: #fff; color: #1d2327; padding: 8px 10px; max-height: 55vh; overflow: auto; margin-block-start: 4px; }
+.aict-woo-actions { text-align: end; margin-block-end: 0; }
+.aict-woo-history ul, .aict-woo-translate fieldset { margin: 6px 0; }
+.aict-woo-history li { border-block-end: 1px solid #f0f0f1; padding-block: 4px; }
+.aict-woo-progress { background: #fff; border: 1px solid #c3c4c7; padding: 8px 12px; margin: 12px 0; }
+.aict-woo-progress progress { width: min(420px, 100%); vertical-align: middle; }
+@media (max-width: 782px) { .aict-woo-compare { grid-template-columns: minmax(0, 1fr); } }
