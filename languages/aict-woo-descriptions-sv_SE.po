@@ -372,3 +372,18 @@ msgstr "Kontrollera påståendet, din inmatning stöder det inte: ”%1$s”."
 
 msgid "Split the text into paragraphs or bullet points."
 msgstr "Dela upp texten i stycken eller punkter."
+
+msgid "Enjoying AI Central Tools? Leave a review"
+msgstr "Gillar du AI Central Tools? Lämna ett omdöme"
+
+msgid "A short, honest review on WordPress.org helps other shop owners decide whether the plugin fits them."
+msgstr "Ett kort, ärligt omdöme på WordPress.org hjälper andra butiksägare att avgöra om tillägget passar dem."
+
+msgid "Rate now"
+msgstr "Betygsätt nu"
+
+msgid "Later"
+msgstr "Senare"
+
+msgid "Never"
+msgstr "Aldrig"

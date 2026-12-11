@@ -372,3 +372,18 @@ msgstr "입력 내용이 뒷받침하지 않는 주장입니다. 확인하세요
 
 msgid "Split the text into paragraphs or bullet points."
 msgstr "텍스트를 문단이나 글머리 기호로 나누세요."
+
+msgid "Enjoying AI Central Tools? Leave a review"
+msgstr "AI Central Tools가 마음에 드시나요? 리뷰를 남겨 주세요"
+
+msgid "A short, honest review on WordPress.org helps other shop owners decide whether the plugin fits them."
+msgstr "WordPress.org에 남긴 짧고 솔직한 리뷰는 다른 쇼핑몰 운영자가 이 플러그인이 맞는지 판단하는 데 도움이 됩니다."
+
+msgid "Rate now"
+msgstr "지금 평가"
+
+msgid "Later"
+msgstr "나중에"
+
+msgid "Never"
+msgstr "다시 보지 않기"

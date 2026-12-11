@@ -372,3 +372,18 @@ msgstr "入力内容に根拠のない表現です。確認してください: �
 
 msgid "Split the text into paragraphs or bullet points."
 msgstr "段落または箇条書きに分けてください。"
+
+msgid "Enjoying AI Central Tools? Leave a review"
+msgstr "AI Central Tools はお役に立っていますか？レビューを書く"
+
+msgid "A short, honest review on WordPress.org helps other shop owners decide whether the plugin fits them."
+msgstr "WordPress.org への短く率直なレビューは、ほかのショップ運営者がこのプラグインが合うかどうかを判断する助けになります。"
+
+msgid "Rate now"
+msgstr "今すぐ評価"
+
+msgid "Later"
+msgstr "後で"
+
+msgid "Never"
+msgstr "今後表示しない"

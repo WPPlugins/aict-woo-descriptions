@@ -360,3 +360,18 @@ msgstr ""
 
 msgid "before a generated text was saved"
 msgstr ""
+
+msgid "Enjoying AI Central Tools? Leave a review"
+msgstr ""
+
+msgid "A short, honest review on WordPress.org helps other shop owners decide whether the plugin fits them."
+msgstr ""
+
+msgid "Rate now"
+msgstr ""
+
+msgid "Later"
+msgstr ""
+
+msgid "Never"
+msgstr ""

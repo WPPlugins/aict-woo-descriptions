@@ -372,3 +372,18 @@ msgstr "Controleer deze bewering, je invoer onderbouwt haar niet: ‘%1$s’."
 
 msgid "Split the text into paragraphs or bullet points."
 msgstr "Verdeel de tekst in alinea’s of opsommingstekens."
+
+msgid "Enjoying AI Central Tools? Leave a review"
+msgstr "Bevalt AI Central Tools? Schrijf een review"
+
+msgid "A short, honest review on WordPress.org helps other shop owners decide whether the plugin fits them."
+msgstr "Een korte, eerlijke review op WordPress.org helpt andere winkeleigenaren te beslissen of de plugin bij hen past."
+
+msgid "Rate now"
+msgstr "Nu beoordelen"
+
+msgid "Later"
+msgstr "Later"
+
+msgid "Never"
+msgstr "Nooit"

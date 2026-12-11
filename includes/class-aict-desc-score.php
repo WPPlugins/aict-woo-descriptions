@@ -64,7 +64,7 @@ if ( ! class_exists( 'AICT_Desc_Score', false ) ) :
 
 final class AICT_Desc_Score {
 
-	const VERSION   = 'ds-20261206';
+	const VERSION   = 'ds-20261210';
 	const MAX_HINTS = 3;
 
 	/** The rules. The same JSON is in aict-desc-score.js (tests/php/desc_score.php compares them). */
@@ -93,7 +93,7 @@ final class AICT_Desc_Score {
   ["(?:^|\\n)[ ]*>[ ]", ""]
  ],
  "claims": [
-  { "id": "dishwasher", "out": [["(dish[- ]?washer|myčk|myčc|umývačk|umývačc|spülmaschine|geschirrspül|zmywar|lavavajillas|lave-vaisselle|lavastoviglie)", "i"]], "in": ["(dish[- ]?wash|myčk|myčc|umývačk|umývačc|spülmasch|geschirrspül|zmywar|lavavajillas|lave-vaisselle|lavastoviglie)", "i"] },
+  { "id": "dishwasher", "out": [["(dish[- ]?washer|(?<![\\p{L}\\p{N}])(?:myčk|myčc|umývačk|umývačc)|spülmaschine|geschirrspül|zmywar|lavavajillas|lave-vaisselle|lavastoviglie)", "i"]], "in": ["(dish[- ]?wash|(?<![\\p{L}\\p{N}])(?:myčk|myčc|umývačk|umývačc)|spülmasch|geschirrspül|zmywar|lavavajillas|lave-vaisselle|lavastoviglie)", "i"] },
   { "id": "microwave", "out": [["(micro-?wave|mikrovln|mikrowell|mikrofal|microondas|micro-?ondes|microonde)", "i"]], "in": ["(micro-?wave|mikrovln|mikrowell|mikrofal|microondas|micro-?ondes|microonde)", "i"] },
   { "id": "oven", "out": [["(oven[- ]?(?:safe|proof)|ovenproof|do trouby|v troubě|backofen|ofenfest|do rúry|v rúre|do piekarnika|w piekarniku|apto para (?:el )?horno|para horno|allant au four|passe au four|adatt\\w* al forno|in forno)", "i"]], "in": ["(oven|troub|backofen|ofen|rúr|piekarnik|horno|au four|forno)", "i"] },
   { "id": "heat", "out": [["(heat[- ]?(?:resistant|proof)|odoln\\w*\\s+(?:proti|vůči|voči)\\s+(?:vysok\\w*\\s+)?teplot|tepeln[ěe]\\s+odoln|žáruvzdor|žiaruvzdor|hitzebeständig|hitzefest|żaroodporn|odporn\\w*\\s+na\\s+(?:wysok\\w*\\s+)?temperatur|resistente al calor|résistant\\w* à la chaleur|resistente al calore)", "i"]], "in": ["(heat|teplot|žáruvzdor|žiaruvzdor|hitze|temperatur|calor|chaleur|calore|°\\s?[CF])", "i"] },

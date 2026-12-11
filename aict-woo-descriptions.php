@@ -3,7 +3,7 @@
  * Plugin Name:       AI Central Tools – Product Descriptions for WooCommerce
  * Plugin URI:        https://aicentraltools.com/api/
  * Description:       Product descriptions from your own product data, with a before/after preview, Undo, bulk drafts in the background, your brand voice, and translation into your shop's other languages with WPML or Polylang. Uses your AI Central Tools API key.
- * Version:           2.0.1
+ * Version:           2.0.2
  * Requires at least: 6.5
  * Requires PHP:      7.4
  * Requires Plugins:  woocommerce
@@ -21,7 +21,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'AICT_WOO_VERSION', '2.0.1' );
+define( 'AICT_WOO_VERSION', '2.0.2' );
 define( 'AICT_WOO_FILE', __FILE__ );
 
 require_once __DIR__ . '/includes/class-aict-woo-core.php';
@@ -29,6 +29,7 @@ require_once __DIR__ . '/includes/class-aict-woo-bulk.php';
 require_once __DIR__ . '/includes/class-aict-woo-history.php';
 require_once __DIR__ . '/includes/class-aict-woo-translate.php';
 require_once __DIR__ . '/includes/class-aict-desc-score.php'; // [2.0.1] the site's quality scorer, byte copy
+require_once __DIR__ . '/includes/class-aict-woo-review.php'; // [2026-12-08] review request (inert while its URL is empty)
 
 final class AICT_Woo_Descriptions {
 
@@ -167,7 +168,7 @@ final class AICT_Woo_Descriptions {
 		echo '<p>' . wp_kses_post( sprintf(
 			/* translators: %s: link to the API keys page */
 			__( 'Create an API key in your AI Central Tools account at %s and paste it here. The key works with the Pro plan (credits per run) or, when description packs are on sale, with a description pack (one description per product, meta description included). A failed run costs nothing.', 'aict-woo-descriptions' ),
-			'<a href="https://aicentraltools.com/account/#api-keys" target="_blank" rel="noopener">aicentraltools.com/account</a>'
+			'<a href="https://aicentraltools.com/account/?utm_source=woo-plugin&utm_medium=plugin#api-keys" target="_blank" rel="noopener">aicentraltools.com/account</a>'
 		) ) . '</p>';
 		if ( '' !== $key ) {
 			self::account_box();
@@ -573,6 +574,9 @@ final class AICT_Woo_Descriptions {
 			}
 		}
 		$out['quality'] = self::quality( $facts, (string) $out['html'], (string) $out['meta'], $lang ); // [2.0.1]
+		if ( class_exists( 'AICT_Woo_Review', false ) ) {
+			AICT_Woo_Review::record_success(); // [2026-12-08] counts toward the review request, nothing else
+		}
 		return $out;
 	}
 
@@ -727,3 +731,4 @@ final class AICT_Woo_Descriptions {
 
 AICT_Woo_Descriptions::init();
 AICT_Woo_Bulk::init();
+AICT_Woo_Review::init();

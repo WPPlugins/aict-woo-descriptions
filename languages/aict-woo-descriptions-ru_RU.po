@@ -372,3 +372,18 @@ msgstr "Проверьте это утверждение, ваш ввод его
 
 msgid "Split the text into paragraphs or bullet points."
 msgstr "Разбейте текст на абзацы или пункты списка."
+
+msgid "Enjoying AI Central Tools? Leave a review"
+msgstr "Нравится AI Central Tools? Оставьте отзыв"
+
+msgid "A short, honest review on WordPress.org helps other shop owners decide whether the plugin fits them."
+msgstr "Короткий честный отзыв на WordPress.org помогает другим владельцам магазинов решить, подходит ли им плагин."
+
+msgid "Rate now"
+msgstr "Оценить сейчас"
+
+msgid "Later"
+msgstr "Позже"
+
+msgid "Never"
+msgstr "Никогда"

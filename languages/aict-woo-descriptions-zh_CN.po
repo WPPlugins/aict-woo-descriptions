@@ -372,3 +372,18 @@ msgstr "请核实此说法，您的输入并不支持：“%1$s”。"
 
 msgid "Split the text into paragraphs or bullet points."
 msgstr "请将文本分成段落或要点。"
+
+msgid "Enjoying AI Central Tools? Leave a review"
+msgstr "喜欢 AI Central Tools 吗？请留下评价"
+
+msgid "A short, honest review on WordPress.org helps other shop owners decide whether the plugin fits them."
+msgstr "在 WordPress.org 上留下简短、真实的评价，可以帮助其他店主判断这个插件是否适合他们。"
+
+msgid "Rate now"
+msgstr "立即评价"
+
+msgid "Later"
+msgstr "稍后"
+
+msgid "Never"
+msgstr "不再提示"

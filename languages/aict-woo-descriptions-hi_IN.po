@@ -372,3 +372,18 @@ msgstr "इस दावे की जाँच करें, आपका इ�
 
 msgid "Split the text into paragraphs or bullet points."
 msgstr "पाठ को अनुच्छेदों या बुलेट पॉइंट में बाँटें।"
+
+msgid "Enjoying AI Central Tools? Leave a review"
+msgstr "क्या AI Central Tools आपको पसंद आ रहा है? समीक्षा लिखें"
+
+msgid "A short, honest review on WordPress.org helps other shop owners decide whether the plugin fits them."
+msgstr "WordPress.org पर एक छोटी, ईमानदार समीक्षा दूसरे दुकान मालिकों को यह तय करने में मदद करती है कि प्लगइन उनके लिए सही है या नहीं।"
+
+msgid "Rate now"
+msgstr "अभी रेट करें"
+
+msgid "Later"
+msgstr "बाद में"
+
+msgid "Never"
+msgstr "कभी नहीं"

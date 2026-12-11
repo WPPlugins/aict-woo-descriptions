@@ -373,3 +373,18 @@ msgstr "Ověřte toto tvrzení, zadání ho nepodporuje: „%1$s“."
 
 msgid "Split the text into paragraphs or bullet points."
 msgstr "Rozdělte text do odstavců nebo odrážek."
+
+msgid "Enjoying AI Central Tools? Leave a review"
+msgstr "Pomohl vám AI Central Tools? Ohodnoťte nás"
+
+msgid "A short, honest review on WordPress.org helps other shop owners decide whether the plugin fits them."
+msgstr "Krátká upřímná recenze na WordPress.org pomůže ostatním majitelům obchodů rozhodnout se, jestli se jim plugin hodí."
+
+msgid "Rate now"
+msgstr "Ohodnotit teď"
+
+msgid "Later"
+msgstr "Později"
+
+msgid "Never"
+msgstr "Už se neptat"

@@ -4,7 +4,7 @@ Tags: woocommerce, product description, ai, translation, wpml
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 2.0.1
+Stable tag: 2.0.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -112,6 +112,11 @@ Not in the plugin. The API key needs the Pro plan or a description pack (when pa
 3. Bulk generation. Descriptions for products picked in Bulk actions wait as drafts under WooCommerce → AI description drafts until you apply them, one at a time or all at once.
 
 == Changelog ==
+
+= 2.0.2 =
+* The link to your AI Central Tools account on the settings page now says it comes from this add-on (utm_source=woo-plugin), so we can see which signups start in WooCommerce. No data from your shop is sent.
+* Quality score: fewer false "claim not supported" hints on Czech and Slovak words.
+* Groundwork for a single, dismissible request for a WordPress.org review (not shown in this version); uninstall also removes its option.
 
 = 2.0.1 =
 * Quality score in the preview: the new description gets a score from 0 to 100 with up to three concrete hints (too short, the product name or an attribute is missing, a claim the product data does not support, no paragraphs, meta description length). Computed in WordPress, the same checks as on aicentraltools.com; no extra call and no credit.

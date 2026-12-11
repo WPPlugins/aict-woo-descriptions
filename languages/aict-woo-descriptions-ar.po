@@ -372,3 +372,18 @@ msgstr "تحقق من هذا الادعاء، مدخلاتك لا تدعمه: «
 
 msgid "Split the text into paragraphs or bullet points."
 msgstr "قسّم النص إلى فقرات أو نقاط."
+
+msgid "Enjoying AI Central Tools? Leave a review"
+msgstr "هل يعجبك AI Central Tools؟ اكتب مراجعة"
+
+msgid "A short, honest review on WordPress.org helps other shop owners decide whether the plugin fits them."
+msgstr "مراجعة قصيرة وصادقة على WordPress.org تساعد أصحاب المتاجر الآخرين على تقرير ما إذا كانت الإضافة تناسبهم."
+
+msgid "Rate now"
+msgstr "قيّم الآن"
+
+msgid "Later"
+msgstr "لاحقًا"
+
+msgid "Never"
+msgstr "أبدًا"

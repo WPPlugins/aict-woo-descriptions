@@ -372,3 +372,18 @@ msgstr "Bu iddiayı kontrol edin, girdiniz bunu desteklemiyor: \"%1$s\"."
 
 msgid "Split the text into paragraphs or bullet points."
 msgstr "Metni paragraflara veya maddelere bölün."
+
+msgid "Enjoying AI Central Tools? Leave a review"
+msgstr "AI Central Tools işinize yarıyor mu? Değerlendirme yazın"
+
+msgid "A short, honest review on WordPress.org helps other shop owners decide whether the plugin fits them."
+msgstr "WordPress.org'da kısa ve dürüst bir değerlendirme, diğer mağaza sahiplerinin eklentinin onlara uygun olup olmadığına karar vermesine yardımcı olur."
+
+msgid "Rate now"
+msgstr "Şimdi değerlendir"
+
+msgid "Later"
+msgstr "Daha sonra"
+
+msgid "Never"
+msgstr "Asla"
